@@ -152,6 +152,30 @@
     "sha256": "1332da2a663f0ba6a9d0a310cd6453877b367dde760d2d49e732deb0cc2e6d09"
   },
   {
+    "file": "cran-education.json.gz",
+    "sha256": "bfb943fb42fa456640933a741f2fc3b6f64ca5540eec0f5ca3e08f776e48eb51"
+  },
+  {
+    "file": "cran-geography.json.gz",
+    "sha256": "38f8938930959dcc75ea7fe3ee0fda3cf04d2aa88edb1c05d2ce20ee496b6b0e"
+  },
+  {
+    "file": "cran-government.json.gz",
+    "sha256": "b8f542ce3d9af49c2d4e70cdf1047819b74031667f3324b00064595f58af40ad"
+  },
+  {
+    "file": "cran-languages.json.gz",
+    "sha256": "af4952287a5601b8051e801b8aa81188bfb21781ed81bc5ba66e4f3f7e108871"
+  },
+  {
+    "file": "cran-sports.json.gz",
+    "sha256": "442ec553f437868efdb5bc36d53bbe412eabc1dddd846adc7ca98931e4683b45"
+  },
+  {
+    "file": "cran-transport.json.gz",
+    "sha256": "af551376a98cbe52d351254000e01302603c92033d07c8aa889173999e53c6ab"
+  },
+  {
     "file": "debian-education.json.gz",
     "sha256": "a11fb1207746b2755a65fd1fcc1b10e08fb94b185a985d5353dd1f67c05dc0fc"
   },
