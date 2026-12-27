@@ -524,6 +524,14 @@
     "sha256": "3a5a5fc01f65e74081cdc27e51421d0957cbb4a9b5f6deebc5862f16dc6ca583"
   },
   {
+    "file": "unesco-heritage-geography.json.gz",
+    "sha256": "6176f8af6b4798366b585617ebfd686d172d93f3fe3efee6d2d283f23a69cc3a"
+  },
+  {
+    "file": "unesco-heritage-history.json.gz",
+    "sha256": "36bbfa702ed47e4d23a0f16b0ca3c3b05596444fb3eefdee35c22e113fcd222f"
+  },
+  {
     "file": "wbcat-education.json.gz",
     "sha256": "682d935002adef35040f7e6f0fd6f5a48c5c9b659930ed42d6ef7746829cd7ed"
   },
