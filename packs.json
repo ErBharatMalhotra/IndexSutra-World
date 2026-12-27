@@ -1810,5 +1810,1029 @@
   {
     "file": "wbcat-transport.json.gz",
     "sha256": "57b40465c618c0d873204b5a5738865e586d0d8e84ab113f3201ce6dd7b93d68"
+  },
+  {
+    "file": "wiki-wikibooks-de-0.json.gz",
+    "sha256": "56ae287ca62c4ca826460c9597a6beb7c9a9af25bb75cf548845e34207267dd2"
+  },
+  {
+    "file": "wiki-wikibooks-de-1.json.gz",
+    "sha256": "f9a03ca923724bdf489ebfb9b2e189b164e8163f7e536470cb92003211a5f505"
+  },
+  {
+    "file": "wiki-wikibooks-de-2.json.gz",
+    "sha256": "b3b8df6a3bb47b97bd2f40baf0101f685bfd3a1e0abefb45ab3ba2c5055a5f0b"
+  },
+  {
+    "file": "wiki-wikibooks-de-3.json.gz",
+    "sha256": "0b833a991cd2aa475d6fd4cfb21a35d4e63b69769cc4edbeefb728c446e9a7c2"
+  },
+  {
+    "file": "wiki-wikibooks-de-4.json.gz",
+    "sha256": "29810c609b3e7bdb941e7cdbff91433b8d1aceb5f443ff1ce2e93d34873f7130"
+  },
+  {
+    "file": "wiki-wikibooks-de-5.json.gz",
+    "sha256": "bd47cabc1ead37f39ab9a10fb2ad8183e716294e644683ccc648eef3a9d96af8"
+  },
+  {
+    "file": "wiki-wikibooks-de-6.json.gz",
+    "sha256": "d38e198e3d25c45d545936ff7c646d83302269c16234d0ed0fabfed9c7d7abe0"
+  },
+  {
+    "file": "wiki-wikibooks-de-7.json.gz",
+    "sha256": "900d51fe3377866ec1d3fad62c004cb8501edb0831b526432d84d0e134ff5600"
+  },
+  {
+    "file": "wiki-wikibooks-de-8.json.gz",
+    "sha256": "d943fa90ed2161c5beb9d2000c56b12bfeddf1e5d476f45181bcb907d0ca3550"
+  },
+  {
+    "file": "wiki-wikibooks-de-9.json.gz",
+    "sha256": "db95d88bd12292195f4e3072142800a9340a60fcdf422d79c9013724087b3157"
+  },
+  {
+    "file": "wiki-wikibooks-de-a.json.gz",
+    "sha256": "3d264d1787eca661bbb5b9200bf9d8f07bf93aa44f791a301ef508886406b491"
+  },
+  {
+    "file": "wiki-wikibooks-de-b.json.gz",
+    "sha256": "49f82e5a0511a31742703f38786ad5d1795e1daeeaa086d9ecdb24a79fa27ba2"
+  },
+  {
+    "file": "wiki-wikibooks-de-c.json.gz",
+    "sha256": "ee795d32a7fe6e3fc79a15883f008ac64f1f56213cd960c05ba7f996b2c2d4d0"
+  },
+  {
+    "file": "wiki-wikibooks-de-d.json.gz",
+    "sha256": "c71f879b95932bc711689e6db97053f35ab31cb707252bd384ba1e5b342c9362"
+  },
+  {
+    "file": "wiki-wikibooks-de-e.json.gz",
+    "sha256": "2185a1e0c5a1c128c33b94413b401ddbb244cbcdce430be6efcc3a3cfc9518b2"
+  },
+  {
+    "file": "wiki-wikibooks-de-f.json.gz",
+    "sha256": "0e3ae469d5a016e3b388ff7ac0caad78ea84d891daea887124a217422af369a4"
+  },
+  {
+    "file": "wiki-wikibooks-en-0.json.gz",
+    "sha256": "fab5a53d0c655036e4a339d6c46d4d092351c5908616603f4123eda943a5624d"
+  },
+  {
+    "file": "wiki-wikibooks-en-1.json.gz",
+    "sha256": "705f34dcdc7e94e78d970a359f80af88b7e31e691b5d16686f7aca27ea8169d0"
+  },
+  {
+    "file": "wiki-wikibooks-en-2.json.gz",
+    "sha256": "b0f65800b9b1383337e2fe5543f5bb28adeec648c9d820e1f23b1ac6dc5e6cd6"
+  },
+  {
+    "file": "wiki-wikibooks-en-3.json.gz",
+    "sha256": "f285ecddd395e6980ea20a0f1ab4e92ff24e58a21ec792381b726df38ab7214e"
+  },
+  {
+    "file": "wiki-wikibooks-en-4.json.gz",
+    "sha256": "d82213a0a0c510028ce756902208b6b870cf6ef3da036b1cb9155aa6b3df1245"
+  },
+  {
+    "file": "wiki-wikibooks-en-5.json.gz",
+    "sha256": "c4c547265210f3e69b8d4883e19f974734d597df0bf0ceef2ec81cbaadf0b22d"
+  },
+  {
+    "file": "wiki-wikibooks-en-6.json.gz",
+    "sha256": "cf5dd9c7a42e599f21ca33397588145b17bfc709c2e666b135685bcf9bf0e8d5"
+  },
+  {
+    "file": "wiki-wikibooks-en-7.json.gz",
+    "sha256": "8cab90ec473067b74fa62efe41a312e4d285c40e97b73949dce5a2be1b8a7f23"
+  },
+  {
+    "file": "wiki-wikibooks-en-8.json.gz",
+    "sha256": "fc1cb1f6c5c6a6c8caea4cd03cb318852b9f652ab36fedc783b2974fb98aee4d"
+  },
+  {
+    "file": "wiki-wikibooks-en-9.json.gz",
+    "sha256": "f3ac88d3e9a233a82188c1c68d5304a8a16ee5d453c832b680b5590d04cbc2cf"
+  },
+  {
+    "file": "wiki-wikibooks-en-a.json.gz",
+    "sha256": "a9d80dc8cde5b19c04638878e2a052296b686340bc2c175a0f8f5bb2ff0b562b"
+  },
+  {
+    "file": "wiki-wikibooks-en-b.json.gz",
+    "sha256": "091631b347471ed44f895bfedc9cc9cba17046eb55440a92a27182142e4ffdcc"
+  },
+  {
+    "file": "wiki-wikibooks-en-c.json.gz",
+    "sha256": "c56709e2d7e68cf6698d70c9c1ce5eb57266c3b7fa76b3aa268b5e90627d9421"
+  },
+  {
+    "file": "wiki-wikibooks-en-d.json.gz",
+    "sha256": "306d15272d04ddfb6603b145479db9ad5116e0fcaf0893b6b0d04101fe36f655"
+  },
+  {
+    "file": "wiki-wikibooks-en-e.json.gz",
+    "sha256": "3aa12aababcc8e33b72bc870996cca4e0829bb190d351b3c9d709b63cebfa7e3"
+  },
+  {
+    "file": "wiki-wikibooks-en-f.json.gz",
+    "sha256": "0926fa31ba9b0c4ca3c12bfd56496ecd1f374e756b8c8d5bf0af7d489e772365"
+  },
+  {
+    "file": "wiki-wikibooks-es-0.json.gz",
+    "sha256": "07e6b311bf1a2089a31f13caaa5d37c4372f71407f1bfba7e7b6855f12aa9c6a"
+  },
+  {
+    "file": "wiki-wikibooks-es-1.json.gz",
+    "sha256": "ac0dee72416596b4dd7872ac1dfa1222e4dd326bf88133c100aecfd9bf15e835"
+  },
+  {
+    "file": "wiki-wikibooks-es-2.json.gz",
+    "sha256": "661d7b0c6e40e29279c6cbd8767d12d86f83a20536bdd700ef7011fff3b3b8ed"
+  },
+  {
+    "file": "wiki-wikibooks-es-3.json.gz",
+    "sha256": "4ccb9e1621dba6913b5ea28e3cabb7b04000661e4126d250ae4855d313bd7d50"
+  },
+  {
+    "file": "wiki-wikibooks-es-4.json.gz",
+    "sha256": "b3706b9661311bbf18f55e88d2475fd8411ecb8193aad20a89a725fb17b18eb6"
+  },
+  {
+    "file": "wiki-wikibooks-es-5.json.gz",
+    "sha256": "1b6f008527e6ae618d3d9630a11fef3b665d4c24619efa7b0c313d42514e8495"
+  },
+  {
+    "file": "wiki-wikibooks-es-6.json.gz",
+    "sha256": "89d2a6e8650e0534e324b15de16749c8c27a7e66459744a37003286503867ae6"
+  },
+  {
+    "file": "wiki-wikibooks-es-7.json.gz",
+    "sha256": "f9d78dba3fb4b7fb0c7fd1a0c519ee2615498417dece6c2d3aac35e7b457c78a"
+  },
+  {
+    "file": "wiki-wikibooks-es-8.json.gz",
+    "sha256": "9d257348a42d031167a9c5d898a3784db66610a46406ce3633a8b51172052ac9"
+  },
+  {
+    "file": "wiki-wikibooks-es-9.json.gz",
+    "sha256": "65ce8bdddf0090e7caca215f52d5ba79c3e9837e351e39dd8a235aec953a131e"
+  },
+  {
+    "file": "wiki-wikibooks-es-a.json.gz",
+    "sha256": "f436bbf7e4e82b4ddbcad23849eced639e3b127b9036a84baf03ae9e2b7c7bf3"
+  },
+  {
+    "file": "wiki-wikibooks-es-b.json.gz",
+    "sha256": "fc9db00e08baf7aa559babaf3a8b01cff86b878b65abafc14a1fdbd4d9d00686"
+  },
+  {
+    "file": "wiki-wikibooks-es-c.json.gz",
+    "sha256": "631f65621f990d3e92a12ad9eef459c742d75ec9b4f2fbc444fd457e1f11f64b"
+  },
+  {
+    "file": "wiki-wikibooks-es-d.json.gz",
+    "sha256": "54c3681d7752445f85622705dc4ce754b54104db7d43e491b6e39b697df4c47f"
+  },
+  {
+    "file": "wiki-wikibooks-es-e.json.gz",
+    "sha256": "b1fb9f8a7cbbef2e68551862c73a7390576875548c50d3a45ab699d7237e47fa"
+  },
+  {
+    "file": "wiki-wikibooks-es-f.json.gz",
+    "sha256": "ef3195b17022d9c66d5efc5e388dbd7ee9bc399c5c57e55b78e29b4fe635881e"
+  },
+  {
+    "file": "wiki-wikibooks-fr-0.json.gz",
+    "sha256": "444b70d86ede3a0095f3682fb71085741a51e990bce9a435881cb89ca0c33fe3"
+  },
+  {
+    "file": "wiki-wikibooks-fr-1.json.gz",
+    "sha256": "c1bd5b0018726df5232699814fc3647edc26aee161d8bfb0630e6bfc48f5141e"
+  },
+  {
+    "file": "wiki-wikibooks-fr-2.json.gz",
+    "sha256": "2141faf5cc7bb7bd24a7d82d471e5f336d9604a3d2d8e4db746332dcf4be22e1"
+  },
+  {
+    "file": "wiki-wikibooks-fr-3.json.gz",
+    "sha256": "97a1c8607e3809378096feb94c54eae8a35d6cc72c79f115fce8fbc81b3c7f23"
+  },
+  {
+    "file": "wiki-wikibooks-fr-4.json.gz",
+    "sha256": "1985ecf8b25572f143e04d9093a83a7dfc65760075b7748329a594ddd3498d78"
+  },
+  {
+    "file": "wiki-wikibooks-fr-5.json.gz",
+    "sha256": "d4b2ac3f5592b8a3302000b47aa5fb52df2f5806a76ac9427c086de7b595a4c3"
+  },
+  {
+    "file": "wiki-wikibooks-fr-6.json.gz",
+    "sha256": "45cb1bc5bb304290ffe08c346fc42f85fe554766692ecad325266598e7e73025"
+  },
+  {
+    "file": "wiki-wikibooks-fr-7.json.gz",
+    "sha256": "c53c05ac0cab196356c8d612473bcca394cc6b80ae95a4ca7e3eb17aeb9fa5be"
+  },
+  {
+    "file": "wiki-wikibooks-fr-8.json.gz",
+    "sha256": "a413a7fdb91919919676ccb70638e569121187fcbbe722d0c7c8e5e3bbe42e1d"
+  },
+  {
+    "file": "wiki-wikibooks-fr-9.json.gz",
+    "sha256": "da7d9f8740d2204a97f3aacf14f8f7500066306afdc3b7572e931f5260ac4fe1"
+  },
+  {
+    "file": "wiki-wikibooks-fr-a.json.gz",
+    "sha256": "2300ab692d32ca975025c36ac1e904cbbbf02a4df36b193b7b4ff97d0720d262"
+  },
+  {
+    "file": "wiki-wikibooks-fr-b.json.gz",
+    "sha256": "9f8bc2124f1ca4a8e0437220b47f1d144e0a4bc4a8687840e6208f8478bd8744"
+  },
+  {
+    "file": "wiki-wikibooks-fr-c.json.gz",
+    "sha256": "9da1a45508aba48905765ac53eb64c1d57385795617a50fa7fdf93856a1fe105"
+  },
+  {
+    "file": "wiki-wikibooks-fr-d.json.gz",
+    "sha256": "b1c85957f2f7988cedd3a886215c1e38467bdccc115c7995de10654a1dec982f"
+  },
+  {
+    "file": "wiki-wikibooks-fr-e.json.gz",
+    "sha256": "9e009c2e617635d9e7fdd8e0587c465fdce7d8558b5c37d4311a7f1312c1524e"
+  },
+  {
+    "file": "wiki-wikibooks-fr-f.json.gz",
+    "sha256": "1f6647abdfba85d16e2ab71675efe30cec4bc85461338ca4a4d490d751843a55"
+  },
+  {
+    "file": "wiki-wikibooks-hi-0.json.gz",
+    "sha256": "1590d22abdbc32b37dad7fd591083223f01831663103e951849cb539e1769940"
+  },
+  {
+    "file": "wiki-wikibooks-hi-1.json.gz",
+    "sha256": "43729cdd156f08ccfb8517910ca242ddafee0059f0ffbfb4ea02506ee8defc6f"
+  },
+  {
+    "file": "wiki-wikibooks-hi-2.json.gz",
+    "sha256": "ad31ed909ddcf15f3114bfb49c68b09bdb3cc238ffb10660707222a05a499745"
+  },
+  {
+    "file": "wiki-wikibooks-hi-3.json.gz",
+    "sha256": "75f236f815687ec90fd1f41a34e84579ff4b0e1158991707681e6fd87065c5f2"
+  },
+  {
+    "file": "wiki-wikibooks-hi-4.json.gz",
+    "sha256": "1f3f17f7dd1dd739eb3cd2a2facab6e2d8e7b7f13a204e3988b539ddef460faa"
+  },
+  {
+    "file": "wiki-wikibooks-hi-5.json.gz",
+    "sha256": "1baa6e0b442103ca1bb9fe9d16cd823228f689c4a72d96fc888bd9863d2f3beb"
+  },
+  {
+    "file": "wiki-wikibooks-hi-6.json.gz",
+    "sha256": "3302753cb6e935d73f0c981f95d5c5da6a3607ca77840f84d4a138f066cda8bc"
+  },
+  {
+    "file": "wiki-wikibooks-hi-7.json.gz",
+    "sha256": "749f777b7094f0348c09062476014b53d5630687ab0fe1c11955fdf454e4c07f"
+  },
+  {
+    "file": "wiki-wikibooks-hi-8.json.gz",
+    "sha256": "13d9df855d9bceb25c9a0309b03ecebe240d8974a67a1567b69178cc97c914f5"
+  },
+  {
+    "file": "wiki-wikibooks-hi-9.json.gz",
+    "sha256": "678fee842fe21e346bb85b6ec8a3d0809e1b4dbf916fb3a974d1bbe0d0d1fc9b"
+  },
+  {
+    "file": "wiki-wikibooks-hi-a.json.gz",
+    "sha256": "047a3e9846aba7be08969b925045ce30282c4e38a59daad30237f777c16e46b3"
+  },
+  {
+    "file": "wiki-wikibooks-hi-b.json.gz",
+    "sha256": "584701ee44548e3e486bc4c8b2b767e60451f5430d113adfdcbb2956a269e42c"
+  },
+  {
+    "file": "wiki-wikibooks-hi-c.json.gz",
+    "sha256": "81f1a62209263193c14735fd89aac4eec28662b9898d763afb5e521235ee39d8"
+  },
+  {
+    "file": "wiki-wikibooks-hi-d.json.gz",
+    "sha256": "2bd255c83b3aa96a6934315b17e9d0e94bbe81e2a6dd726eb4e4279f16084a92"
+  },
+  {
+    "file": "wiki-wikibooks-hi-e.json.gz",
+    "sha256": "8840d2b81603fdac4bf69681b7e89c1cb5e6c6d3675980baa79b61054efac47f"
+  },
+  {
+    "file": "wiki-wikibooks-hi-f.json.gz",
+    "sha256": "ff1d44deff3c28a215ce11dc762289d99d86e39376b18cc22100701c03fc1771"
+  },
+  {
+    "file": "wiki-wikiversity-de-0.json.gz",
+    "sha256": "b3a6c62b22d9088a092fce9769bd101acfb9cb1df06a869a5d9442227278b394"
+  },
+  {
+    "file": "wiki-wikiversity-de-1.json.gz",
+    "sha256": "01b85b7422b653cc9d9c2ef08d8e87be3ba080f45d931aa60c05e1a534da3e7f"
+  },
+  {
+    "file": "wiki-wikiversity-de-2.json.gz",
+    "sha256": "09d7e460843932955413fbc0d15954bff1ea7a8c0d1b1586731eccb4da8f1e10"
+  },
+  {
+    "file": "wiki-wikiversity-de-3.json.gz",
+    "sha256": "b1468e57e1c4567c1566ed06eea01c4ca91e3956314a20fbcc8adf99fbae120f"
+  },
+  {
+    "file": "wiki-wikiversity-de-4.json.gz",
+    "sha256": "11bb68d801c099da2e471ffdd15484d3daa3980485235ab1190b15d615714a48"
+  },
+  {
+    "file": "wiki-wikiversity-de-5.json.gz",
+    "sha256": "ba7d65497086ede8710f40a5f1102e18d35d7d86013e656b8377f512fbb86bc3"
+  },
+  {
+    "file": "wiki-wikiversity-de-6.json.gz",
+    "sha256": "78ee5ff10453ed813e198bc0c499db9247d018f039d0e83e1646d368298016e5"
+  },
+  {
+    "file": "wiki-wikiversity-de-7.json.gz",
+    "sha256": "a1c275ddce3a3d9542c96b18d42d0026fcc93db258164626f63b2bc0988ffe08"
+  },
+  {
+    "file": "wiki-wikiversity-de-8.json.gz",
+    "sha256": "ed97f4066f991c7c37142d2758d2bbd86e4d004de520d9eeece7c70725bbb726"
+  },
+  {
+    "file": "wiki-wikiversity-de-9.json.gz",
+    "sha256": "b9b3df3de633d22b8f77eaf798f77d4c3c0f860a6e5490f67d29b43ec08c7f8e"
+  },
+  {
+    "file": "wiki-wikiversity-de-a.json.gz",
+    "sha256": "4135af486f3456d6ee7f8cfb2e06a0a55565c69f1c44681e9f19330819c681ed"
+  },
+  {
+    "file": "wiki-wikiversity-de-b.json.gz",
+    "sha256": "2288306765c40bd9142e59429024396d4ba20d0ca0703dbb6b42e6c6c6fc2b39"
+  },
+  {
+    "file": "wiki-wikiversity-de-c.json.gz",
+    "sha256": "d009e32827dbc362a56b4eacb913b65b822393a4d77818c15fe6ce6a7f4c0d51"
+  },
+  {
+    "file": "wiki-wikiversity-de-d.json.gz",
+    "sha256": "b63f3a088ed9fe75baee534c973c10ed840f2b7f8ecc6370dec29982c0d4b0df"
+  },
+  {
+    "file": "wiki-wikiversity-de-e.json.gz",
+    "sha256": "5b6f67942d6a107540e1e823dbc5045ef24eb258b722d0f2e2e3bed9f0a566a4"
+  },
+  {
+    "file": "wiki-wikiversity-de-f.json.gz",
+    "sha256": "66954ea438855aec1537323ea065b2c0eb4f9da02aa3e5836f1f20c8d7345695"
+  },
+  {
+    "file": "wiki-wikiversity-en-0.json.gz",
+    "sha256": "a23feee02f346fb975a178ff708f99b95a1740a35315c6b6482a3af0fce3df1c"
+  },
+  {
+    "file": "wiki-wikiversity-en-1.json.gz",
+    "sha256": "86c2ec8e100cd7f690e5c9ef43d7310b367b65d74bf1f7e894f02b7c07061965"
+  },
+  {
+    "file": "wiki-wikiversity-en-2.json.gz",
+    "sha256": "a60ca1a386b493a8b6ed319c055b4fc74421e15dafca93007f2610b839bc62f2"
+  },
+  {
+    "file": "wiki-wikiversity-en-3.json.gz",
+    "sha256": "efc26d0a859f89dac874eab45935dcacb0301524c824d0e990c8907564a8e9f5"
+  },
+  {
+    "file": "wiki-wikiversity-en-4.json.gz",
+    "sha256": "4c213c00a811cf745b5483645a743358a6530c42f6b7a114c89ac1576d490ccf"
+  },
+  {
+    "file": "wiki-wikiversity-en-5.json.gz",
+    "sha256": "6f3fbd8f81964fccced1a05847ac288418df7d1fd5780076faa1ab70958dbe86"
+  },
+  {
+    "file": "wiki-wikiversity-en-6.json.gz",
+    "sha256": "6b2b5cab758377917f8827be92f18e0ce8dec221e1c31f4c420f33cfc6a87867"
+  },
+  {
+    "file": "wiki-wikiversity-en-7.json.gz",
+    "sha256": "510f5cced91ac850f2dd0459d1d7f02321e5b4aecdd2f9404b17b56effd58638"
+  },
+  {
+    "file": "wiki-wikiversity-en-8.json.gz",
+    "sha256": "f5d0c8ce38befc634900f7455b873d1e443faadc474b3a8806ffc570e291b247"
+  },
+  {
+    "file": "wiki-wikiversity-en-9.json.gz",
+    "sha256": "84b0d07a358adc35b8db9ab2e8a9c8ef80c109a69f05b297bf597cb0e4d8e473"
+  },
+  {
+    "file": "wiki-wikiversity-en-a.json.gz",
+    "sha256": "22de3a8d21c947bcc7ee374cf013160ca187e46b4ff2a0749a9e3b064f5d9060"
+  },
+  {
+    "file": "wiki-wikiversity-en-b.json.gz",
+    "sha256": "30e27ea3862f108f65b98d5888182024c7846cb9cf942e1f5087711e3adec440"
+  },
+  {
+    "file": "wiki-wikiversity-en-c.json.gz",
+    "sha256": "57715eb75a7876d9adbbb88aa29ce35af30d4d61865ddadb5cece2397778d7be"
+  },
+  {
+    "file": "wiki-wikiversity-en-d.json.gz",
+    "sha256": "085892ac67aebdbd661823fd0fb2c60e73e7a9121946434c764de4ff71f22c32"
+  },
+  {
+    "file": "wiki-wikiversity-en-e.json.gz",
+    "sha256": "24e95711797e6706704a02fd5907c2cdc8c6bcd5037850896d92878b50970e02"
+  },
+  {
+    "file": "wiki-wikiversity-en-f.json.gz",
+    "sha256": "5caa60fec18a74b89fd6a9e55c016982d88243d1ebc83805ad7a803d945eb33b"
+  },
+  {
+    "file": "wiki-wikiversity-es-0.json.gz",
+    "sha256": "96c722e80ce41615d64b2905d22f83ab3d2119a8dbe38fab92df40331a93216d"
+  },
+  {
+    "file": "wiki-wikiversity-es-1.json.gz",
+    "sha256": "7d42c88d597a2e72d59017280b1b1d347914932c509711cdd34af51951af78a4"
+  },
+  {
+    "file": "wiki-wikiversity-es-2.json.gz",
+    "sha256": "171a684756e4a25141dc49cf842ca5577eb6d1aa673ca8b779ac22d213a6d709"
+  },
+  {
+    "file": "wiki-wikiversity-es-3.json.gz",
+    "sha256": "e831a447540012b51efb65345e918c27a8dd81023d404ffc8b953199cb45bf23"
+  },
+  {
+    "file": "wiki-wikiversity-es-4.json.gz",
+    "sha256": "32cb033c3dc638cecb4c4f3a3ec197b670dc395ea743b0334ef3eba1341dc6a8"
+  },
+  {
+    "file": "wiki-wikiversity-es-5.json.gz",
+    "sha256": "5fcfc1f2ad944b9659a31a78f4b3e9ee63c9cd4d260f2b3b1eb8d4549454344f"
+  },
+  {
+    "file": "wiki-wikiversity-es-6.json.gz",
+    "sha256": "ca7332bd7def431ef32609e2ce5c6dfeab7d729891fb20a921f7c04556a61ad5"
+  },
+  {
+    "file": "wiki-wikiversity-es-7.json.gz",
+    "sha256": "9b118c10921ea9e44f7525c23fbdefb0bb47581a519c8a04d26964e3caec25b8"
+  },
+  {
+    "file": "wiki-wikiversity-es-8.json.gz",
+    "sha256": "b2e8b2d0d56ff90867eb9e678850eeac8e5e10177da9db25bea646e8491aab90"
+  },
+  {
+    "file": "wiki-wikiversity-es-9.json.gz",
+    "sha256": "678df6cf6a0c9140df612162a6092c2c030769de9dc43e49f9794277212706a5"
+  },
+  {
+    "file": "wiki-wikiversity-es-a.json.gz",
+    "sha256": "65289012b430961f1edbf1eaf63f604dc96b91d26692ed51013f57db974c2732"
+  },
+  {
+    "file": "wiki-wikiversity-es-b.json.gz",
+    "sha256": "19256d0394b55c5c98b6efccdb97c71a0e5386bfdb91b941428de75313b2cd37"
+  },
+  {
+    "file": "wiki-wikiversity-es-c.json.gz",
+    "sha256": "5be03654bd02106b0e45c41b2f6423b2a2de1c9e0e0f97a0edda7d28088f2edb"
+  },
+  {
+    "file": "wiki-wikiversity-es-d.json.gz",
+    "sha256": "2eb61fca1985cb51c8206252be0a9d50ae092f1c61c9df9092dfaaf270783425"
+  },
+  {
+    "file": "wiki-wikiversity-es-e.json.gz",
+    "sha256": "c8650a858496e91d96507f526dd923e328d9f6c8137200ecd04e4202d5946dcb"
+  },
+  {
+    "file": "wiki-wikiversity-es-f.json.gz",
+    "sha256": "4d3734f738d3122456050b0d51eb05f26cee6190695a1b2fdfe8b1eef89675f0"
+  },
+  {
+    "file": "wiki-wikiversity-fr-0.json.gz",
+    "sha256": "c09d9a430c50ecedc4e8ce8773dd0de45f14e1f440bf2d756341a48077eaab01"
+  },
+  {
+    "file": "wiki-wikiversity-fr-1.json.gz",
+    "sha256": "67cdeb93f4f067e933114c4696d5573bc817f57d6130806c87a7effb44082cad"
+  },
+  {
+    "file": "wiki-wikiversity-fr-2.json.gz",
+    "sha256": "21c4a1d1aa6ff1a4ce4951546b8361e3e75a68b114da881974688928f82f2af4"
+  },
+  {
+    "file": "wiki-wikiversity-fr-3.json.gz",
+    "sha256": "b1d94edda4bc549d2fc60c0f04b2d46ef5d9b4c3d0edf15472f31316e50a413b"
+  },
+  {
+    "file": "wiki-wikiversity-fr-4.json.gz",
+    "sha256": "3837c6bba0a85c818bf33b1f6cdb4563f58e682d74bfb205c596f3fe8ca22270"
+  },
+  {
+    "file": "wiki-wikiversity-fr-5.json.gz",
+    "sha256": "8b16a69964478afee6679a038a22760d50ecba3ad840023addd6e28297ec4c5a"
+  },
+  {
+    "file": "wiki-wikiversity-fr-6.json.gz",
+    "sha256": "75a79f59e667db2866b2ad0708d1551f187185c14c4db662e1c01e5a3349eca8"
+  },
+  {
+    "file": "wiki-wikiversity-fr-7.json.gz",
+    "sha256": "42a9aa5baf1ae7e8b9a675e853530d894f89033c2f5f702ec4a6ba8d7e435c18"
+  },
+  {
+    "file": "wiki-wikiversity-fr-8.json.gz",
+    "sha256": "46273bcd23d69d693a8d29ef8d4d7957524fb05f2d0f29c0a643c6ed7b9ae09d"
+  },
+  {
+    "file": "wiki-wikiversity-fr-9.json.gz",
+    "sha256": "3f06884840052d5337796ee4404a778f89e7f6a147a1736a219d7817ad9ea64e"
+  },
+  {
+    "file": "wiki-wikiversity-fr-a.json.gz",
+    "sha256": "ef3b15f905ab49ff00ae7369bcce37ec51840b5ef5a1b4dec3a64a2837d74a14"
+  },
+  {
+    "file": "wiki-wikiversity-fr-b.json.gz",
+    "sha256": "5c63732de73729a683a69872ee21d2d2d4d4174a60a57dbc69291bd1653e1682"
+  },
+  {
+    "file": "wiki-wikiversity-fr-c.json.gz",
+    "sha256": "a06ff18bf75fefdea4478814aeb5284c13ba82cbd21244b1c21db0c4aff2377f"
+  },
+  {
+    "file": "wiki-wikiversity-fr-d.json.gz",
+    "sha256": "bc2747403c433580e482c00b5abd336cfe222decec2872f3bee852ea5a2e5a5d"
+  },
+  {
+    "file": "wiki-wikiversity-fr-e.json.gz",
+    "sha256": "71a8e8f910c41a3aa9af8113b92278ef7d71f0eff852dc00f29dfd7461f0706e"
+  },
+  {
+    "file": "wiki-wikiversity-fr-f.json.gz",
+    "sha256": "fa5a83030f00932a2fd245ce9ce219f232abf95e1f8a0f22be5d5eda875ec485"
+  },
+  {
+    "file": "wiki-wikiversity-hi-0.json.gz",
+    "sha256": "d393bb796407aae66d9f9b8c4a2ba59e3487028a4e052cec6ff9ef0d62feb8e2"
+  },
+  {
+    "file": "wiki-wikiversity-hi-1.json.gz",
+    "sha256": "d5f36753a9390438c974535ad8db586665e7a19e868e64e726dcb66c015ad6bb"
+  },
+  {
+    "file": "wiki-wikiversity-hi-2.json.gz",
+    "sha256": "06a186068301d9c3f45c9d237ec0059aa47bbab0301cb2704ba3c122d2cbe50b"
+  },
+  {
+    "file": "wiki-wikiversity-hi-3.json.gz",
+    "sha256": "74a499e0b70ab9444ac4dcff234df6721a5250459f9f620e832c8d89b456ead2"
+  },
+  {
+    "file": "wiki-wikiversity-hi-4.json.gz",
+    "sha256": "6be5af79b234c90b0d5b1add477867de5e6a097db05bc5fcff09dded18e8adc2"
+  },
+  {
+    "file": "wiki-wikiversity-hi-5.json.gz",
+    "sha256": "1d8f89a66adfd9d68db3737cd49f8773813d054d27de9fbb2dad127996bc9c95"
+  },
+  {
+    "file": "wiki-wikiversity-hi-6.json.gz",
+    "sha256": "8e2b30168ce32029950ba9715696a0b65a8290fa8ae6b1f77161ebe79e1a1d70"
+  },
+  {
+    "file": "wiki-wikiversity-hi-7.json.gz",
+    "sha256": "5205f47f77aaeadb0ba775d6916592425d921adbd97b9a585d00da8c36fd7dc5"
+  },
+  {
+    "file": "wiki-wikiversity-hi-8.json.gz",
+    "sha256": "8de0d67e4703b58d287d25e64eef6faff69fb36a5b8b6b28bc9dc821757560d0"
+  },
+  {
+    "file": "wiki-wikiversity-hi-9.json.gz",
+    "sha256": "d84cf94fff00fdc0a7d4fb3d315b01319192a975a325583ab106acf56cc542ac"
+  },
+  {
+    "file": "wiki-wikiversity-hi-a.json.gz",
+    "sha256": "31c0db62b6a5b44c1096e6a1846d110b7b4714d5f818d7961a838920726e0ce0"
+  },
+  {
+    "file": "wiki-wikiversity-hi-b.json.gz",
+    "sha256": "42e6a4046c1aed579dd468c932714d861680efdc5a2dba282b755b52935cb49d"
+  },
+  {
+    "file": "wiki-wikiversity-hi-c.json.gz",
+    "sha256": "cb77fbf0cd25bf7caf3930406394e5b789ae2eb3c6a00ce3df261e79eb8e4119"
+  },
+  {
+    "file": "wiki-wikiversity-hi-d.json.gz",
+    "sha256": "6777fb1dc35ac387faf909a086543e8222c121b06d188fa271cafe9e887e913c"
+  },
+  {
+    "file": "wiki-wikiversity-hi-e.json.gz",
+    "sha256": "962831866496d54aae35057f81b48e1c94b35dbfea9bf34c2ada73ac9bec2c59"
+  },
+  {
+    "file": "wiki-wikiversity-hi-f.json.gz",
+    "sha256": "4e88d2f43ed29d107c3793c67bd718dea94d6266f4cf869ded92e78811d480d6"
+  },
+  {
+    "file": "wiki-wikivoyage-de-0.json.gz",
+    "sha256": "11947bfb5c8afcd398acca74ad4e3dc3cd2ddcb057f04b02d4f3344b1231ed8b"
+  },
+  {
+    "file": "wiki-wikivoyage-de-1.json.gz",
+    "sha256": "c7df5359ce7d81835bb1925e4b5a3a1f551b1a68f3eccb0ab850c30a70a0658e"
+  },
+  {
+    "file": "wiki-wikivoyage-de-2.json.gz",
+    "sha256": "00934cb4ef34ad8d48740ed905186581a1dca3785764eeb8fee40fca54f54e0a"
+  },
+  {
+    "file": "wiki-wikivoyage-de-3.json.gz",
+    "sha256": "cb993c5a959d3cfa6d3628df01175773ca107b4e69bc21db7da7796f01a59c53"
+  },
+  {
+    "file": "wiki-wikivoyage-de-4.json.gz",
+    "sha256": "3512caa2af5c4a9b0ffd70b9d1e9ccf3be61ce7b072edc233d2820860e2f1002"
+  },
+  {
+    "file": "wiki-wikivoyage-de-5.json.gz",
+    "sha256": "18e3c1956db63287be22421b95429f6f9098df7e8eef568f0f1a4f17116da0b3"
+  },
+  {
+    "file": "wiki-wikivoyage-de-6.json.gz",
+    "sha256": "ca2cc4963f196d8cf4c476bd7666e668370505bd937562f62132b1d9823a86a9"
+  },
+  {
+    "file": "wiki-wikivoyage-de-7.json.gz",
+    "sha256": "eb25373ab843557887d24340eec08cc644669b7b6f5a4d564a3345fc451c3ba7"
+  },
+  {
+    "file": "wiki-wikivoyage-de-8.json.gz",
+    "sha256": "069708093aabaae23d46d569aac404518fe69392b1a2fff976a41ef1ad4a59e6"
+  },
+  {
+    "file": "wiki-wikivoyage-de-9.json.gz",
+    "sha256": "fb7ea2d5e5284e21a58429cff66ab7e4f1352d1fa85189862682a2a0bc58efca"
+  },
+  {
+    "file": "wiki-wikivoyage-de-a.json.gz",
+    "sha256": "74e3176b9d7cd0a052cfb30e586d32a37955d55bfbbfa91bbbea5cd08390398d"
+  },
+  {
+    "file": "wiki-wikivoyage-de-b.json.gz",
+    "sha256": "97b8642d1f55f66c53e749474dd1b41eedfad3bd5b31304bfa5136b197ffb3f2"
+  },
+  {
+    "file": "wiki-wikivoyage-de-c.json.gz",
+    "sha256": "64454a31d1da8c8b0d0aa3fc2d5bca14a00efd9929ab96e059e678b9fbca3922"
+  },
+  {
+    "file": "wiki-wikivoyage-de-d.json.gz",
+    "sha256": "e4b43a758befbd24efc84cb2709f42f50ed761939afddcc2c995b02b80ab9a4d"
+  },
+  {
+    "file": "wiki-wikivoyage-de-e.json.gz",
+    "sha256": "2667f1ac726a36b3cb4f00c3fe6352b2d799fb2dafe63126c186d5e8986cbf65"
+  },
+  {
+    "file": "wiki-wikivoyage-de-f.json.gz",
+    "sha256": "64f0cc3858cd6530b2d5b2aa9407d0fe241b2fd9d5c7d902235eff6dccf2926c"
+  },
+  {
+    "file": "wiki-wikivoyage-en-0.json.gz",
+    "sha256": "024d94d7ce414438ab506c4acb5c61707a80693be1c7f13f76fca451c69cf918"
+  },
+  {
+    "file": "wiki-wikivoyage-en-1.json.gz",
+    "sha256": "0d553c02ef42f6f2bc907a8ef8e9a82b056869d7566712f9fc0b9a492be191a0"
+  },
+  {
+    "file": "wiki-wikivoyage-en-2.json.gz",
+    "sha256": "1b584d23ff67e2846e35529b65f27e866dda197b13ca4109c7b1557262d38c23"
+  },
+  {
+    "file": "wiki-wikivoyage-en-3.json.gz",
+    "sha256": "8eda4b59a60ac8a6069c52eedca6c209d2b70061d2e6eb6f86349bb4a41653f5"
+  },
+  {
+    "file": "wiki-wikivoyage-en-4.json.gz",
+    "sha256": "b9307be201700960effb0301e7ba89faaf640fcc23b2b9a3c245619c585ad7a3"
+  },
+  {
+    "file": "wiki-wikivoyage-en-5.json.gz",
+    "sha256": "bae8dc3743f2df4524ba71bfd9c9b3769f2f61e5e766ee69e5afcb18bbc52790"
+  },
+  {
+    "file": "wiki-wikivoyage-en-6.json.gz",
+    "sha256": "3859f631d40cc40259a6ee53e3409ba453b350d5d3b3504e5945f54740eacab1"
+  },
+  {
+    "file": "wiki-wikivoyage-en-7.json.gz",
+    "sha256": "a21776251ce94e396cf188022db2fb01f6c443553af6f9bf8f3bd174a553f999"
+  },
+  {
+    "file": "wiki-wikivoyage-en-8.json.gz",
+    "sha256": "f3b0f7edaf70aff2a32f022f9c52c3393406898e6ee3195ab4541afed30cb82b"
+  },
+  {
+    "file": "wiki-wikivoyage-en-9.json.gz",
+    "sha256": "fb06920d96913f3730f573e1f642b2f2eb683ce9b492eea3d47a6c8425b62413"
+  },
+  {
+    "file": "wiki-wikivoyage-en-a.json.gz",
+    "sha256": "65c72961c08af09c8d4f3efc7c9851156aeca877a9a35e5b6e556b1cacf3148c"
+  },
+  {
+    "file": "wiki-wikivoyage-en-b.json.gz",
+    "sha256": "c8300c6ef62d550c0dd7653497981a4f568c8ad028ad013ce9a2fb4d71a953da"
+  },
+  {
+    "file": "wiki-wikivoyage-en-c.json.gz",
+    "sha256": "ac0a863a591ab59d7dcf58832b3c7580c82ffd8c4c4b7a7481f7e9d1a35fd9e6"
+  },
+  {
+    "file": "wiki-wikivoyage-en-d.json.gz",
+    "sha256": "73cc8de8b9defbb606e304cbe9182293828506cb3b2b2d664c962c1080128428"
+  },
+  {
+    "file": "wiki-wikivoyage-en-e.json.gz",
+    "sha256": "4233ad6e2c1d1a94c8b86de020dedfbc5e484a4641179724e191a0406bdc7150"
+  },
+  {
+    "file": "wiki-wikivoyage-en-f.json.gz",
+    "sha256": "b5114997ccfebc9a65ddc66aa244ae3d1aba2482e1cf5c6ef2eba5d75a0d4aa9"
+  },
+  {
+    "file": "wiki-wikivoyage-es-0.json.gz",
+    "sha256": "c87403ae21a05d90c4b41b3b212c63a09f46a43d4c16f9cc8d5813425995f100"
+  },
+  {
+    "file": "wiki-wikivoyage-es-1.json.gz",
+    "sha256": "f6d46692b0dd05f4df3ed7d9047750da4a4791e01e786dea83fc90492e729387"
+  },
+  {
+    "file": "wiki-wikivoyage-es-2.json.gz",
+    "sha256": "8a76bf3cf331fa6686780a6c217cdc5a100315e3e9f0a0add3b31a554403f568"
+  },
+  {
+    "file": "wiki-wikivoyage-es-3.json.gz",
+    "sha256": "b5a9d0d9f0777b53a49da64cc64c4ca924de6bb7455836894acb8f2feaa5b080"
+  },
+  {
+    "file": "wiki-wikivoyage-es-4.json.gz",
+    "sha256": "e082a2eb6dfd167b1573ede1359473136ba25643c1bdb8631a2c1334b51639d7"
+  },
+  {
+    "file": "wiki-wikivoyage-es-5.json.gz",
+    "sha256": "125a08c02e33a3e8c9137f29e22217c66be350dad684c8854428ec7b4cb99df0"
+  },
+  {
+    "file": "wiki-wikivoyage-es-6.json.gz",
+    "sha256": "80e2470e9083a9dd7b79f733bc21fd98f19f05929e9683ad0ae5d128a59b26c4"
+  },
+  {
+    "file": "wiki-wikivoyage-es-7.json.gz",
+    "sha256": "cd72467fb17751a15a60be7467451479a0588624bbb7fce5a011fe0feb7d33dc"
+  },
+  {
+    "file": "wiki-wikivoyage-es-8.json.gz",
+    "sha256": "3c4319af7d4166a0b8cdb784f57cd4690d841eae42da3abfb9ea05d958cf320f"
+  },
+  {
+    "file": "wiki-wikivoyage-es-9.json.gz",
+    "sha256": "2b5d515ec4edea8ca0cf7fa741fd1de12b475df58e866b12e75ba91f26bd40c6"
+  },
+  {
+    "file": "wiki-wikivoyage-es-a.json.gz",
+    "sha256": "488a93e2819dfaac9925bce2e871d6ecde56cb3e2415746c5e4db5c0b4e067d3"
+  },
+  {
+    "file": "wiki-wikivoyage-es-b.json.gz",
+    "sha256": "06f59191065f247d28117fe8009ddf69f91946c25bc36d08c4b0d7e03921cae6"
+  },
+  {
+    "file": "wiki-wikivoyage-es-c.json.gz",
+    "sha256": "414e1dfd0ca603171f6dd7a94ac8a4c045b5aae2c3b842e4df29e24c7b954b7e"
+  },
+  {
+    "file": "wiki-wikivoyage-es-d.json.gz",
+    "sha256": "32b59a93c34a53d2b8e1ad46ffcf515ead4eab89f8b75dc5fd1233a19b6ad11d"
+  },
+  {
+    "file": "wiki-wikivoyage-es-e.json.gz",
+    "sha256": "0dd37dc59a535efdbe6721d04b1283342cb0d5225fe8741797c8e9594555d123"
+  },
+  {
+    "file": "wiki-wikivoyage-es-f.json.gz",
+    "sha256": "10ca3a86bfbabb04d0b87b25bdcbc3df371695005b118a527f5afda15e14edee"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-0.json.gz",
+    "sha256": "3d4cc33a5172800cab346fdd0c9622404b1791717a7ec083fc89709b2846a9de"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-1.json.gz",
+    "sha256": "193eb6fc3da8cc7e3c20e7f60c13e8283fb9828e19a281ebe100908976147165"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-2.json.gz",
+    "sha256": "7dcec1d85bd208d38f615c85b1f8a10d6723c6a424ab93d60dca3332de2706cf"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-3.json.gz",
+    "sha256": "e83d1ba39c70d4f60fd143822110ee464fb9d2a3200414ee8bc6528697b76ec0"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-4.json.gz",
+    "sha256": "7880d440d13cd9eed6027659f7e6b60cb575ccb77f73df7c67720d4ed56b920a"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-5.json.gz",
+    "sha256": "a5cb70962059b66363a59e696c5566eaedf5d7cdf3e1c666a99d959365fa4284"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-6.json.gz",
+    "sha256": "644d69526f4a8d441e7ffa7016e95ca52c0eefec09be43e75cb7417228613ecd"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-7.json.gz",
+    "sha256": "26533ce2e1743295d15f1de2defd7bd1a1132e8f9c34a7f9fdbce3525ba41a31"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-8.json.gz",
+    "sha256": "5ece3cee618d567bd1a50d7aed05ddc233845303771c21ff7d53c210233a39c7"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-9.json.gz",
+    "sha256": "ace9f000a2fc00214ef1d48fd8ad074c634a3fd7fa9a6538a743181cfce48e6c"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-a.json.gz",
+    "sha256": "fd0371bfba640a65c903eeb7bccd1cbacff77df9703a05142bbcec1357b148c8"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-b.json.gz",
+    "sha256": "3af39bf1356290d68bf080fa33c5f331398f19c4990fb73d72b35a4cba8822f9"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-c.json.gz",
+    "sha256": "c20886972753325dc7a2785fe0eea4a6b58f082a5326eb2f74dbeb213e2b1e4c"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-d.json.gz",
+    "sha256": "d3b5104392ac059b67be48aa267ddccefde378700cf3135cbe47d75a671ca58d"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-e.json.gz",
+    "sha256": "ce5a220d3ae19df61c7be8a1c70ec7553328be437d07728deedbbef2154716cb"
+  },
+  {
+    "file": "wiki-wikivoyage-fr-f.json.gz",
+    "sha256": "c5d729380f163a0fd468f520218523b460336b8aaecb93208f83b2789e39eddf"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-0.json.gz",
+    "sha256": "195ecf85fa1b7b822b831c0bb070461300865b51601454668f1e4d90d977ddcd"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-1.json.gz",
+    "sha256": "4421eb55aa8be6ebad20e2e7a70a98dc5042f415a98c87df75d2fa504176b06f"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-2.json.gz",
+    "sha256": "048e32910ddb365680b8b2d9f1afcf57cce18c3bffc1c75b30d9fdc4ffcd2520"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-3.json.gz",
+    "sha256": "4bb871f31256f8b7f563b8442fa3c8bb94328b3bc42ffb801279089fbefbf0cf"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-4.json.gz",
+    "sha256": "f24f04971cf0041eeb6b5311f31bfa2e03cd934f294d6e8e79f9f00b5f7a6952"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-5.json.gz",
+    "sha256": "376b505bb20bfaead48f7577995c3b1c6c3a6bc55b7bd5c402ef921b54bce1db"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-6.json.gz",
+    "sha256": "cc6848402569cac06827be74f8672b1cb5196b0c840f4f0839bd7a05025f4043"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-7.json.gz",
+    "sha256": "4748d386f23bc2989c9f7bc91d37498f8b40c3fc8179d1c05c137b65570c9ca7"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-8.json.gz",
+    "sha256": "bad295bce150063aefa881348fbbbfa94f80e223d189abea4b53f7b7dadc5c3f"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-9.json.gz",
+    "sha256": "cd10fa9912a488d93542d80735d22a0d8eb8a01ba9b20bb6398a7f67033b561a"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-a.json.gz",
+    "sha256": "53a15629a43e512f21e38f9e0536ef28c39e05b29ef3f07611c50956dcd2d7a9"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-b.json.gz",
+    "sha256": "706d90ddec501548205bbb9e3e8add442e36b9f455ab8af46889621ad3e5180f"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-c.json.gz",
+    "sha256": "8aa0657f8289469c6c13839dfce6363ad8a1dc83d20a186160b6d31729638eda"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-d.json.gz",
+    "sha256": "69dab6847c2d5374e643b54c1de884cbc9f351ce349a0d2b172cce131028756c"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-e.json.gz",
+    "sha256": "8222e0af0af1cec1e3093102c5f9cdb8348acf8eb0074133f925963b60c3cf31"
+  },
+  {
+    "file": "wiki-wikivoyage-hi-f.json.gz",
+    "sha256": "ec6b95792c0c0faa9ab35b551d4ae337c49c11b8ee2630000e8dee69b1f4e806"
+  },
+  {
+    "file": "wiki-wiktionary-hi-0.json.gz",
+    "sha256": "f647d2ed68600f5cb885f486987807759fa7e07d968f4c2ac22a03dfc946dd94"
+  },
+  {
+    "file": "wiki-wiktionary-hi-1.json.gz",
+    "sha256": "f7b41b91cce3533ce50caf633b26954ad113d7e935442f0c5d2e3d77709515e1"
+  },
+  {
+    "file": "wiki-wiktionary-hi-2.json.gz",
+    "sha256": "42c492e92899d9621cd418c74484ecaae4141d2a6d01f57590a615a93e91950e"
+  },
+  {
+    "file": "wiki-wiktionary-hi-3.json.gz",
+    "sha256": "0b24261dd50c2d0827d4c222ee133b1040e3755f3f3f02908f7be3be044a8b04"
+  },
+  {
+    "file": "wiki-wiktionary-hi-4.json.gz",
+    "sha256": "fb077f781576a3620df7a4f3d472f4b616560a5d7f1747d5a2c508882ae8322d"
+  },
+  {
+    "file": "wiki-wiktionary-hi-5.json.gz",
+    "sha256": "fc0f4081a1d696fea56d7f7890d96aab5370e8ebc9f7220b794ee9e04b6d3865"
+  },
+  {
+    "file": "wiki-wiktionary-hi-6.json.gz",
+    "sha256": "7962f6454a75090b431048a4ae1d7280d9d53a6dea72af4dc4527b06def7d463"
+  },
+  {
+    "file": "wiki-wiktionary-hi-7.json.gz",
+    "sha256": "8a9c54396bff51e7bface304c8b6813679e1acfc862e6d362ba55369db1819d1"
+  },
+  {
+    "file": "wiki-wiktionary-hi-8.json.gz",
+    "sha256": "f931fb674dd97620a7cac46bbed583706e91180522441c439a267062460b1509"
+  },
+  {
+    "file": "wiki-wiktionary-hi-9.json.gz",
+    "sha256": "d4c2db23d5e105ae5b5df56f23116d8682ff4961398a2ada5b7c27e8b2446631"
+  },
+  {
+    "file": "wiki-wiktionary-hi-a.json.gz",
+    "sha256": "289f2764653969fda99f44a91fc44d0872a180fdbcd07fc1052db2018950f98f"
+  },
+  {
+    "file": "wiki-wiktionary-hi-b.json.gz",
+    "sha256": "75239e9488ddc1038d8a56cc7add3ff94c91e5021b84d130cb476d7b99db8069"
+  },
+  {
+    "file": "wiki-wiktionary-hi-c.json.gz",
+    "sha256": "caa3c4d4e489d04b845704a89f135074d724f360dd8915f70a77daaa0cd2a0c2"
+  },
+  {
+    "file": "wiki-wiktionary-hi-d.json.gz",
+    "sha256": "585d71449a46a6d9c50712507cf11f01fb43163eba515040977f703e96c5bfc0"
+  },
+  {
+    "file": "wiki-wiktionary-hi-e.json.gz",
+    "sha256": "d511591cf9a4707490512aa1d124a9342d9e8c87825b5d4bc610b6e7751b5a31"
+  },
+  {
+    "file": "wiki-wiktionary-hi-f.json.gz",
+    "sha256": "12df0da66b47b49d990f5da9c06e57f5e3e910665b3fa36bc7b9e7463de7d33c"
   }
 ]
