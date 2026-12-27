@@ -525,11 +525,11 @@
   },
   {
     "file": "unesco-heritage-geography.json.gz",
-    "sha256": "6176f8af6b4798366b585617ebfd686d172d93f3fe3efee6d2d283f23a69cc3a"
+    "sha256": "d92390c01ae183bd786213be022ca0144be72586bf10fca8449499b3fa1e04d7"
   },
   {
     "file": "unesco-heritage-history.json.gz",
-    "sha256": "36bbfa702ed47e4d23a0f16b0ca3c3b05596444fb3eefdee35c22e113fcd222f"
+    "sha256": "97048afa0025fdbdcb003da93fca8c2a3968a7f9cf34a3d89d2b5f75c29e22ad"
   },
   {
     "file": "wbcat-education.json.gz",
