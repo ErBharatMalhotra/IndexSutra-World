@@ -176,6 +176,134 @@
     "sha256": "af551376a98cbe52d351254000e01302603c92033d07c8aa889173999e53c6ab"
   },
   {
+    "file": "crate-languages-0.json.gz",
+    "sha256": "c6bff299a5f647b2c20434c324d955b3598abadc16789d7970f92a4f194fd8d5"
+  },
+  {
+    "file": "crate-languages-1.json.gz",
+    "sha256": "25b3da1b8fc59d0ec27c8f27300f0710c44716af01658108d8f461267f2a0863"
+  },
+  {
+    "file": "crate-languages-2.json.gz",
+    "sha256": "17b46e86160a2d9681da4c8c9fff0ea7feab54658e771a3f7a7d76e6326cce38"
+  },
+  {
+    "file": "crate-languages-3.json.gz",
+    "sha256": "6db2e57d70e59d962fbb9daa8c6ab243ed2cf1dadc1fae7c45835e7551dfa233"
+  },
+  {
+    "file": "crate-languages-4.json.gz",
+    "sha256": "669aa60c2c07d9819a25842a364d154ccc763ec1b4f009bdb382249bd05b5184"
+  },
+  {
+    "file": "crate-languages-5.json.gz",
+    "sha256": "3eb3db950323c076b7bdf603eaea50a441462226d3a68ac96c377fc2ef4707c4"
+  },
+  {
+    "file": "crate-languages-6.json.gz",
+    "sha256": "00d2ae29b39ebb111bc9b82df82e6c9a9aef0b8355432d3121fa36905fc63c8f"
+  },
+  {
+    "file": "crate-languages-7.json.gz",
+    "sha256": "181b942d6e5a5bea948d20d7095214dedf14476d0bac22affee830fd80410257"
+  },
+  {
+    "file": "crate-languages-8.json.gz",
+    "sha256": "4d063bc63b140a76b08c3da2828cc0691fb6bd51c02a2e70a2c133dcea96776a"
+  },
+  {
+    "file": "crate-languages-9.json.gz",
+    "sha256": "052860f6dae6777b8702627347235b66ea4fe1d49fc18f98614af43a1a282ad0"
+  },
+  {
+    "file": "crate-languages-a.json.gz",
+    "sha256": "4c08b76b4aa1a2eabefb266395100c053c119a0f1810c7c956a241d1f4014103"
+  },
+  {
+    "file": "crate-languages-b.json.gz",
+    "sha256": "af18d4c06b2f9c9d5e7ca1f9d8c0194eb85ef96fb5abeb25431a412e73a10a4b"
+  },
+  {
+    "file": "crate-languages-c.json.gz",
+    "sha256": "105bcc21de84196cf05f93a3765d841f8fa0e22298bb2aa331e90d2cb6a09460"
+  },
+  {
+    "file": "crate-languages-d.json.gz",
+    "sha256": "0e691a42f6b197bf571ad262499dd12917eb245f81082cea16bca3b475557c60"
+  },
+  {
+    "file": "crate-languages-e.json.gz",
+    "sha256": "87e3344cb9705bef00ebc6d510059e1e3371f86d19ed1d964518eb397162ee19"
+  },
+  {
+    "file": "crate-languages-f.json.gz",
+    "sha256": "0cc5dac7cbcb053aafe939d704a36edc6eaf2ca252f08fd69db813e9c66019f2"
+  },
+  {
+    "file": "crate-media-0.json.gz",
+    "sha256": "0fe1f37bd692f8cf53a5d38bc3ace57ff96b73a1f582bfb430b9050b723bb11f"
+  },
+  {
+    "file": "crate-media-1.json.gz",
+    "sha256": "2508af392d6329b21778587641e5cce6e6ffdd11099d9daa1f1172a13aba2ecb"
+  },
+  {
+    "file": "crate-media-2.json.gz",
+    "sha256": "9d95a94f0159a0c7653735e7a0544fbd9c2ab9bbb76192c493ca3de4c90ef590"
+  },
+  {
+    "file": "crate-media-3.json.gz",
+    "sha256": "e80700342d1a88ab88560cab5592691261f46e5051018e6f9b13c5766e6c3aec"
+  },
+  {
+    "file": "crate-media-4.json.gz",
+    "sha256": "d12f2444392a641b751331fae20f9c2bfe2d8441a507f687aeda6f64206414ec"
+  },
+  {
+    "file": "crate-media-5.json.gz",
+    "sha256": "bd7e82d0b080230cb3ff46831f699814ab9ea7438ab321b37aec7a7b16a898c0"
+  },
+  {
+    "file": "crate-media-6.json.gz",
+    "sha256": "a6d14da6a0258aad7f5a9b05e5ec09951c7e832aa884de0209fffe5c54cf1ca4"
+  },
+  {
+    "file": "crate-media-7.json.gz",
+    "sha256": "7e412d261eb5519b6452b9781c4fc67d457ded157e1c746ceab5766f6177ef70"
+  },
+  {
+    "file": "crate-media-8.json.gz",
+    "sha256": "f129180f68b3e050f4f340a850a1825ffac5e9448f4239a676872d6216114c14"
+  },
+  {
+    "file": "crate-media-9.json.gz",
+    "sha256": "c4b17c700f8478cab0ce3aecfa0423ab863aa90a7d86fe3305a6bb9222321f4e"
+  },
+  {
+    "file": "crate-media-a.json.gz",
+    "sha256": "daba392e273a2493e29af0073701157f84d42fa3371938b012c0592a5b2eedf7"
+  },
+  {
+    "file": "crate-media-b.json.gz",
+    "sha256": "03402cda7f5c4949b79d63d806daf9a27f3e8ce465d0c484c4780da37f63216a"
+  },
+  {
+    "file": "crate-media-c.json.gz",
+    "sha256": "bd3d85b92c311c0da7ab4ddefb04d399f510021a48d7b14ff46bd4486b2fcc37"
+  },
+  {
+    "file": "crate-media-d.json.gz",
+    "sha256": "db2d24cd0c104b6ce25792a02abeb455e935cbb0b7799f3c93131096ef09a72d"
+  },
+  {
+    "file": "crate-media-e.json.gz",
+    "sha256": "f0f204729e7177c1664ec2f6e36614455208adfcb6e518fd6856903f632a1000"
+  },
+  {
+    "file": "crate-media-f.json.gz",
+    "sha256": "562b7ecc73f16e6f408bad4728f35c03c5a323baa06bb6cb2da3626cbfd58505"
+  },
+  {
     "file": "debian-education.json.gz",
     "sha256": "a11fb1207746b2755a65fd1fcc1b10e08fb94b185a985d5353dd1f67c05dc0fc"
   },
