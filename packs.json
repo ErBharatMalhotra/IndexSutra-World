@@ -248,6 +248,14 @@
     "sha256": "b8ba40ac7a78ebd92bd22aa665c0a2480014ca255dfdc0dd8189a5b0fdf4fed8"
   },
   {
+    "file": "fdroid-education.json.gz",
+    "sha256": "acca55b96a9e22df641fa011150b66ec7c6381a2ba05740ab7aefe0959a9d818"
+  },
+  {
+    "file": "fdroid-media.json.gz",
+    "sha256": "cfa23fe3986fabed7877fab5be933e77cc071e9cf60774976b4002cbbd368ec6"
+  },
+  {
     "file": "mbartist-00.json.gz",
     "sha256": "4d9b67290e11b4a7fcf26c2548738b9883f436a0b1376e92350839cca482da1f"
   },
