@@ -1876,6 +1876,454 @@
     "sha256": "caefb8bbbf2f8d98d689d742de8eb8ea37e438f97249735c927827b2cfdb02fa"
   },
   {
+    "file": "wdentity-education-0.json.gz",
+    "sha256": "436fedf462513aec35a0f31cae01f5e630ca7e60b56b0e9bb5a793f8cfcc7445"
+  },
+  {
+    "file": "wdentity-education-1.json.gz",
+    "sha256": "b944f8c8f69638f237bceb3fc8431e8597e44226325dcc263840209170799780"
+  },
+  {
+    "file": "wdentity-education-2.json.gz",
+    "sha256": "9f577434a22b2385806a1415addf5b2c3f58e183745daa1803a51632c306f9c2"
+  },
+  {
+    "file": "wdentity-education-3.json.gz",
+    "sha256": "8087b595964bc10f116751deda34e08e1f80d5632b3c1ae6d52287c57f422c76"
+  },
+  {
+    "file": "wdentity-education-4.json.gz",
+    "sha256": "6a415544c9efeac9435dac0832dee61443386e74bc18cfdac5a2fe387fa49fe4"
+  },
+  {
+    "file": "wdentity-education-5.json.gz",
+    "sha256": "cb041038c78d8e7c150c5601ca8866a9925ac4702f2900a56b083d912a21d389"
+  },
+  {
+    "file": "wdentity-education-6.json.gz",
+    "sha256": "371e010c6fb889e54d957dd5bbf914af453240ca5540e949695188f40aa24574"
+  },
+  {
+    "file": "wdentity-education-7.json.gz",
+    "sha256": "dd1beacb5694aa4e1bfc3a437f567a66f969bf0e377aaf355be75761f99e2b42"
+  },
+  {
+    "file": "wdentity-education-8.json.gz",
+    "sha256": "25be3fa267dc07e45e414c9c52b551f3671e08ec7c97682e125832888d8543f2"
+  },
+  {
+    "file": "wdentity-education-9.json.gz",
+    "sha256": "8a1b42be6ec9a50ad2e286a84e3e218b6cbb4c439ba99fdba9d307883ee3a5b1"
+  },
+  {
+    "file": "wdentity-education-a.json.gz",
+    "sha256": "3bdc2f360537e4ea053fa16c21eea2e07de7aa1f969475fd3b5fed5c4a4689c9"
+  },
+  {
+    "file": "wdentity-education-b.json.gz",
+    "sha256": "e35f1057e948228dee8c2cceb7d3b99cd28237075a075c8bc334fb91a0e7ec3e"
+  },
+  {
+    "file": "wdentity-education-c.json.gz",
+    "sha256": "ff0ab5d5f1b37ce00faaa973d1a9474b209b7aa10aed218a94688137568b2ad3"
+  },
+  {
+    "file": "wdentity-education-d.json.gz",
+    "sha256": "1510d6e6516314a23709869c543d2fbbd510e42336df189fd8e8246df86abe32"
+  },
+  {
+    "file": "wdentity-education-e.json.gz",
+    "sha256": "ee80f716ab2760243f1a2753e0f6e6fcc614d1605c55eddbb7ad84ff6b5467ac"
+  },
+  {
+    "file": "wdentity-education-f.json.gz",
+    "sha256": "a76779bf3bf36d3e296f253a2baf7be4429e9f81aeb8b9964beee9e9ab0a52ef"
+  },
+  {
+    "file": "wdentity-general-0.json.gz",
+    "sha256": "a89580ffd161d70c4656e375ff3f1f2486efa06cc4d9248723d25036ee5a1b74"
+  },
+  {
+    "file": "wdentity-general-1.json.gz",
+    "sha256": "e2cec93059e380f9798c9be44571fbb8b3ec9f00eff142bd16b734e61916e669"
+  },
+  {
+    "file": "wdentity-general-2.json.gz",
+    "sha256": "778db5cc9b6cbe7862f9f3f5a39430d3f56b8dd1db24ac9ccd9469916b3b287f"
+  },
+  {
+    "file": "wdentity-general-3.json.gz",
+    "sha256": "d9ce26924e61b60891789ad72191bd038fe204145f8e6e8cc320a957ebc32f98"
+  },
+  {
+    "file": "wdentity-general-4.json.gz",
+    "sha256": "87a30632358b7760afea1b6baf0f1e1d5c9a89a15fa97fd65c7af4db41d849cb"
+  },
+  {
+    "file": "wdentity-general-5.json.gz",
+    "sha256": "4dd2453db02fd8dee7097e62853b1cf80cc131d7e346cf3ddb8c193ca55f1850"
+  },
+  {
+    "file": "wdentity-general-6.json.gz",
+    "sha256": "d37d063528d785da2a39362be1e0b5782f9d2327b4af2a1db2c4527b35f9d58f"
+  },
+  {
+    "file": "wdentity-general-7.json.gz",
+    "sha256": "6cf1f1f7885275600663ff508dafc1e17b9776208a06b23a262b5041a7ed5d93"
+  },
+  {
+    "file": "wdentity-general-8.json.gz",
+    "sha256": "0a867cc5d3bb7d8e60e52bb691e3bcd9a81320c8c0e793c1c839f58e8f12a7c1"
+  },
+  {
+    "file": "wdentity-general-9.json.gz",
+    "sha256": "5cab300a57fdce9549187935404560f3f91fef92f3b312f7df6293c5a611cf1b"
+  },
+  {
+    "file": "wdentity-general-a.json.gz",
+    "sha256": "84861283841ba7564b23f18199f84b4d98521ba8a01b1a10043759010f311d44"
+  },
+  {
+    "file": "wdentity-general-b.json.gz",
+    "sha256": "5a58ed6efd9a9b826302e1570f35970ec700e7b91b4414d5e647542190332ddf"
+  },
+  {
+    "file": "wdentity-general-c.json.gz",
+    "sha256": "f9029c36c543b202f543155efa813610029fbdd60be963e6fa3b75348f2f1703"
+  },
+  {
+    "file": "wdentity-general-d.json.gz",
+    "sha256": "f0fc5498c3d73dc78d61a7524d9605d36d4133a96bd52299044239bc1407453d"
+  },
+  {
+    "file": "wdentity-general-e.json.gz",
+    "sha256": "c91d3e2bf001aa08eb3e93c6b3b19e065027ed133cdaf9d8c95b9a7f51a7ef57"
+  },
+  {
+    "file": "wdentity-general-f.json.gz",
+    "sha256": "7fad531cecf4878e91ab88cebe420ea465df375c2ca5d58909433220a016ce0d"
+  },
+  {
+    "file": "wdentity-geography-0.json.gz",
+    "sha256": "7191d5b9b1c0f4680f5e3ef2cfd8085ae492fede4adb575f9f9db54dfb60c314"
+  },
+  {
+    "file": "wdentity-geography-1.json.gz",
+    "sha256": "25674eb967d563dc8233951e87120b29061fc3b65750fa0dd665664d5c558515"
+  },
+  {
+    "file": "wdentity-geography-2.json.gz",
+    "sha256": "8585efb251a02050050b8195f74f2a0a76c14be886259499b3ec75f54cc41194"
+  },
+  {
+    "file": "wdentity-geography-3.json.gz",
+    "sha256": "a3f10b1f28a1a26d39cc9be1089637e45f1ef5b8a5bfba0d4bdc7a892f2ebe42"
+  },
+  {
+    "file": "wdentity-geography-4.json.gz",
+    "sha256": "d54f487182a31d0f0f1363d026fe1103061e4fe3f23e8a766a2b0428c29838a8"
+  },
+  {
+    "file": "wdentity-geography-5.json.gz",
+    "sha256": "e360f625e74c4c86dd7496711decb3976c35663dc8c7dff06855a0407411d814"
+  },
+  {
+    "file": "wdentity-geography-6.json.gz",
+    "sha256": "4e999d99ef4b87cd3d8ff77513483099df085be6383ea435f328e253012cdfca"
+  },
+  {
+    "file": "wdentity-geography-7.json.gz",
+    "sha256": "5987e14f1e0ca14661f7b5ee6b4cf19c505d3f46405be8d74127615363588175"
+  },
+  {
+    "file": "wdentity-geography-8.json.gz",
+    "sha256": "13aed2bcfa902999834b304df06a60bee0410db507462ff0a174d97fdba1400d"
+  },
+  {
+    "file": "wdentity-geography-9.json.gz",
+    "sha256": "dffe8e4dfd0087dc8857a732f5d6db4cd3cbb2909729613e39eab4d10d45108c"
+  },
+  {
+    "file": "wdentity-geography-a.json.gz",
+    "sha256": "e4b20c7119f06d10bc68d8fe193adb40ecd4b31ea72997c6005ce9619ac2d92e"
+  },
+  {
+    "file": "wdentity-geography-b.json.gz",
+    "sha256": "cb5a1a439f4f3fd9d367a36c7db653b7392f315cf10560bd44476df8b94e0678"
+  },
+  {
+    "file": "wdentity-geography-c.json.gz",
+    "sha256": "538b82bc8731e0e1ab6a985df2edf2b70d7a7ead6e3dc2f35bbb952cb91a98e7"
+  },
+  {
+    "file": "wdentity-geography-d.json.gz",
+    "sha256": "f274707bf297f768134a5f81ec9715f9628a7cc8f4fc1530a2682f8a2908cf65"
+  },
+  {
+    "file": "wdentity-geography-e.json.gz",
+    "sha256": "896632f01713c68bbb603db4465ea3f7e243574425193a1373e1e80dd175d597"
+  },
+  {
+    "file": "wdentity-geography-f.json.gz",
+    "sha256": "09774c147630bd562139ca49c8e8abd4743e157c740eacb6dcb62e2471d8aad3"
+  },
+  {
+    "file": "wdentity-government-0.json.gz",
+    "sha256": "f869a4c8364e3473b1036ff80b6b89cdd7cb5bb5d6e73390c57d33f9f5b4c60b"
+  },
+  {
+    "file": "wdentity-government-1.json.gz",
+    "sha256": "b49ca93ea10f86e24651473def7e3c2f53f0bf0bc0aa3ecf014afa228c4e2f0d"
+  },
+  {
+    "file": "wdentity-government-2.json.gz",
+    "sha256": "08fb4e72b88ca03a524f0b9798aabd003f10672b8463fc47ed6d6c31cc1a5b67"
+  },
+  {
+    "file": "wdentity-government-3.json.gz",
+    "sha256": "ce06fba91eeac1ca1e65553f72e45fc171b837ccbbe7ed63ca85c9f500ed92e5"
+  },
+  {
+    "file": "wdentity-government-4.json.gz",
+    "sha256": "f347e6588ec0b0c41d6e3eefec52b33a8e5ed2f52cd00296c8ecbe2def606f4e"
+  },
+  {
+    "file": "wdentity-government-5.json.gz",
+    "sha256": "9e241b9f68bab28d6b6a9b4a0090eadfc6b8ddc89516a36c18bf07db713571b1"
+  },
+  {
+    "file": "wdentity-government-6.json.gz",
+    "sha256": "748a7f0359a60ebe11f45fe705511169fcea89015327efe1451cd1150a9f4a75"
+  },
+  {
+    "file": "wdentity-government-7.json.gz",
+    "sha256": "ccaaabbd1cf3424b569d6448c1abff31f2c62ae99c748c0b79251fba58379aa7"
+  },
+  {
+    "file": "wdentity-government-8.json.gz",
+    "sha256": "685412537fb08df85cff26da380e3b4ddd59bd1e28b3322e569973dcd3c67bfe"
+  },
+  {
+    "file": "wdentity-government-9.json.gz",
+    "sha256": "16f7102585ad6c2d28ba6e3b647e1ffb409df79a7eb157db3fd3d8514566607f"
+  },
+  {
+    "file": "wdentity-government-a.json.gz",
+    "sha256": "b78e327935d0882a739f2875f9c2190b095bc618b42461de290142817354d432"
+  },
+  {
+    "file": "wdentity-government-b.json.gz",
+    "sha256": "5361739b9166875ee6697539c211365a1b5171d06cce1342fd788805206922a1"
+  },
+  {
+    "file": "wdentity-government-c.json.gz",
+    "sha256": "821c03668a00f51b503d8c3fe2cb0033397b81ad2e9d05241a6f9b4eb15df292"
+  },
+  {
+    "file": "wdentity-government-d.json.gz",
+    "sha256": "c546a7845fdddc42469d91f8797039a59221556120b22d7039dbee739fec6147"
+  },
+  {
+    "file": "wdentity-government-e.json.gz",
+    "sha256": "5ad6b1c8fe5b4e4c61d5bba4067ac6aa83403e586948c2abf83e2bd8a85a7dea"
+  },
+  {
+    "file": "wdentity-government-f.json.gz",
+    "sha256": "06859108fc7a6d7120bdab6d961bbd880d4129a2b492edce75009818b74e9df6"
+  },
+  {
+    "file": "wdentity-history-0.json.gz",
+    "sha256": "2cd4ff9c6f3b0df948f128c82c1cc815e6ac472540c83fae9316b43d519e7ff6"
+  },
+  {
+    "file": "wdentity-history-1.json.gz",
+    "sha256": "89e684d2b2554e760b62364508079ce54ed2363abf9d513e974598eeb1894a1d"
+  },
+  {
+    "file": "wdentity-history-2.json.gz",
+    "sha256": "94c506e8f7ace318b7d1235f5d38b9d779ec3aad642c14459fa57a1f0faa71cb"
+  },
+  {
+    "file": "wdentity-history-3.json.gz",
+    "sha256": "3cde510b3672fd17ee9786f64dd992f1b2f30fb53fd5e69d31848df94e630a5d"
+  },
+  {
+    "file": "wdentity-history-4.json.gz",
+    "sha256": "713fa35221690874994d3374a4ec8c5bb335e658962f0265710d8a9b6be52b50"
+  },
+  {
+    "file": "wdentity-history-5.json.gz",
+    "sha256": "7e85e62d3d790bff7af3e390292531c21e72c3570473a3dd93d6c4e13503ecb7"
+  },
+  {
+    "file": "wdentity-history-6.json.gz",
+    "sha256": "07ad8759d543e7cd18f19980aff16ff456a61d56d0293a91c3a63ea226dd6fd4"
+  },
+  {
+    "file": "wdentity-history-7.json.gz",
+    "sha256": "513365784d0f01ae809150d1c48ded1e3a29dfcc7d07a8c9b1a9cae99ed0e132"
+  },
+  {
+    "file": "wdentity-history-8.json.gz",
+    "sha256": "89925a80a103de6dda7137144357eac9be9a4c937d0f43c1e855a9f7f37070b6"
+  },
+  {
+    "file": "wdentity-history-9.json.gz",
+    "sha256": "208db271705f5388db71624b985071c0439fcf643b663f6f85bf757fc66fb3fc"
+  },
+  {
+    "file": "wdentity-history-a.json.gz",
+    "sha256": "2a85a4561eba67bbbeff80593c6e47d9035d680c4892d11985af50809dabcd54"
+  },
+  {
+    "file": "wdentity-history-b.json.gz",
+    "sha256": "d5e239e8e0634d8dfb7ea4765de8b930ead767b45aa3c276b76b4d75bce38517"
+  },
+  {
+    "file": "wdentity-history-c.json.gz",
+    "sha256": "5f535cd80c188b847a7c9c2cdf0021703f996064fdf226d6fdaf33eff6219387"
+  },
+  {
+    "file": "wdentity-history-d.json.gz",
+    "sha256": "4c160d3f054efd65c22c89cbed68b33d213764af17e8cd56d6cde1b4e1e8e17e"
+  },
+  {
+    "file": "wdentity-history-e.json.gz",
+    "sha256": "8fa507ad3c64c9c769c8a586100e0e182a285733878a6bbc70d0c092a8b73e13"
+  },
+  {
+    "file": "wdentity-history-f.json.gz",
+    "sha256": "39b59ef63f2d78d9d1720a1a47afbf6b091cd9c6787a6911e451f4ce34f17066"
+  },
+  {
+    "file": "wdentity-languages-0.json.gz",
+    "sha256": "2de60cda076927102280767c52b6981b524d50a27875e2d629a404de232e155e"
+  },
+  {
+    "file": "wdentity-languages-1.json.gz",
+    "sha256": "864b3e177d61c74f2582341ddeeda76edb9c4b91b5fc955e888bf3b2c0a3d722"
+  },
+  {
+    "file": "wdentity-languages-2.json.gz",
+    "sha256": "8ae83de9cc65afa7823752bb69e217ab3de44da34d1215fcf532576caeac8178"
+  },
+  {
+    "file": "wdentity-languages-3.json.gz",
+    "sha256": "3d18f05cac848e1e2ff54940014e238e1b08c61eb91ed5958a6bfdcba93eb91a"
+  },
+  {
+    "file": "wdentity-languages-4.json.gz",
+    "sha256": "a32bcf96c865d57773339c3b019ea946d06730a9c5940db52b0e610f1bc8f509"
+  },
+  {
+    "file": "wdentity-languages-5.json.gz",
+    "sha256": "3910efc4c9c2f1ffff825bf32e58844a4e4334a08ff2c62da0156a44b77f1f1d"
+  },
+  {
+    "file": "wdentity-languages-6.json.gz",
+    "sha256": "34e332cf73c2785bb2e0afcfaaf1ba94ab91efaebd5467edb72bb4e14477f19f"
+  },
+  {
+    "file": "wdentity-languages-7.json.gz",
+    "sha256": "900affa113896308d292dc6cc7f06571eb760d37ca9399903b0256e97ebc8400"
+  },
+  {
+    "file": "wdentity-languages-8.json.gz",
+    "sha256": "c3a68ca985ba12f59c90c2094607dd7673e41dd398134cabd332568e6c47c90c"
+  },
+  {
+    "file": "wdentity-languages-9.json.gz",
+    "sha256": "86050081dfb765111495207716d1e0e6ddc49316b340c01f64c8cc2bba18467e"
+  },
+  {
+    "file": "wdentity-languages-a.json.gz",
+    "sha256": "f3dfdb3dc6ca4135b9994d78b93b11c2c2acb607fde116aabb249742cf28936d"
+  },
+  {
+    "file": "wdentity-languages-b.json.gz",
+    "sha256": "f6aff0ba4493b20e27a25523a373c2354dfe479c5064e4b1833319f70228a92a"
+  },
+  {
+    "file": "wdentity-languages-c.json.gz",
+    "sha256": "ad6e4304fd6bb730ab00a111df29ebc61eebfe57ef56bfe0321c69470de006f9"
+  },
+  {
+    "file": "wdentity-languages-d.json.gz",
+    "sha256": "4c694a1a1c76c4deadf8c60605a31e5c1d0ac378ee23393a754238f9319937e1"
+  },
+  {
+    "file": "wdentity-languages-e.json.gz",
+    "sha256": "2b453cce2edfe8dec8cde6c9ca641dbecd1a1c3fb70a9e528747056eef5f8e3c"
+  },
+  {
+    "file": "wdentity-languages-f.json.gz",
+    "sha256": "0790c1efb61d7d295e7ca6407f8e96330dfdec250131c5fdf92015c7640442d1"
+  },
+  {
+    "file": "wdentity-law-0.json.gz",
+    "sha256": "2678e53946aa5e7e3053b83fe09f58469563d2cd66c26be47ec069ed50dda283"
+  },
+  {
+    "file": "wdentity-law-1.json.gz",
+    "sha256": "18927b8a2e4b34e5b55216600ab851f25bbf9e9acf7dbc04aef531cf49279577"
+  },
+  {
+    "file": "wdentity-law-2.json.gz",
+    "sha256": "53ae7aa1c275d28bc3680c840ed93a9e13fe369d2eb159223c6bd2261a238d0f"
+  },
+  {
+    "file": "wdentity-law-3.json.gz",
+    "sha256": "c6782b3574a195c27784b04eeea11bc847c55cd69b71084e1e496bf455bdf505"
+  },
+  {
+    "file": "wdentity-law-4.json.gz",
+    "sha256": "3e15a587b513f6016edee6ebe36fc4e7e116b6b5a20d1c92ae0aad953a566598"
+  },
+  {
+    "file": "wdentity-law-5.json.gz",
+    "sha256": "5894d5ecfe2093cef5150499a583ee8d2fb9d3460d930ddc0bfe842455a7db88"
+  },
+  {
+    "file": "wdentity-law-6.json.gz",
+    "sha256": "cea5d0ae543999c6c1c5feb017b8274081d9b7b59b9b4e66a1e017ee2532df88"
+  },
+  {
+    "file": "wdentity-law-7.json.gz",
+    "sha256": "1122de7d83d90d3bc1c5faa04c64dbd34383743fdae87737580c6d4b4946fd65"
+  },
+  {
+    "file": "wdentity-law-8.json.gz",
+    "sha256": "2ed9afec91811ba16f2607e496318dfb869fd89e6e25b66d05b998a6447fe6a0"
+  },
+  {
+    "file": "wdentity-law-9.json.gz",
+    "sha256": "52358c4fa8bb0b5d6e15007b6695529e669c05cfe13bea85b7589d1460a20506"
+  },
+  {
+    "file": "wdentity-law-a.json.gz",
+    "sha256": "fc788b6843dc6acb6449926a0241d433bdae83e79b562986eeb6f1a21fa43daf"
+  },
+  {
+    "file": "wdentity-law-b.json.gz",
+    "sha256": "13820e8bd143b23ea4eeae3852c861a5d852d9901e547697c5ef00154fa750e6"
+  },
+  {
+    "file": "wdentity-law-c.json.gz",
+    "sha256": "ec210905e55e84e41f1744cdda10bfb4e8b2457fbf7aac0ce0141377b6eaa7d8"
+  },
+  {
+    "file": "wdentity-law-d.json.gz",
+    "sha256": "e45d7bd25b383cc558912fe02b4004f9197855cb093b6f6cd6cf98d0dc7c4e94"
+  },
+  {
+    "file": "wdentity-law-e.json.gz",
+    "sha256": "441402895704fcbd5f2528ddcbbc01febde80bc987444a5f0fb081ffb32fb2fd"
+  },
+  {
+    "file": "wdentity-law-f.json.gz",
+    "sha256": "fda080e37662d3bf5102edadfb6f5c53ee7e9ac62a92e4c85190540b0cd97253"
+  },
+  {
     "file": "wdentity-lifestyle-0.json.gz",
     "sha256": "9d23076ecbaea3ba4e7bb85d53934145f96d7293c1b59a28ab8039003d633243"
   },
@@ -2004,6 +2452,70 @@
     "sha256": "07875eef28a3ca1e1427c83dfc54dfcb1d684bb7c01fbcb830388bf2a27a1fd9"
   },
   {
+    "file": "wdentity-reading-0.json.gz",
+    "sha256": "e6ed17f6bbda86548d334ef16d0eb8f1c1d6c0fea37c755f1c4479abf4405f6c"
+  },
+  {
+    "file": "wdentity-reading-1.json.gz",
+    "sha256": "e4b9f3505241e454b3e6df17e103d5d3bdd5175f07117006196b2500f4b9d4f6"
+  },
+  {
+    "file": "wdentity-reading-2.json.gz",
+    "sha256": "b0055d1c007570fad4a0ee9e4ab0c89415ea2be16de6f40cb44c210e9c3007db"
+  },
+  {
+    "file": "wdentity-reading-3.json.gz",
+    "sha256": "2b352c6dd7a9ccca5afd8dac5266cbe9993c305d3155ada3641fd852133e56e2"
+  },
+  {
+    "file": "wdentity-reading-4.json.gz",
+    "sha256": "107f87d542fdf3e417f39324cfd19643a1107e694d6fb6b6c90e4e8d14c66fab"
+  },
+  {
+    "file": "wdentity-reading-5.json.gz",
+    "sha256": "a6912af816b23c8b2bb30791b7062985ee93c8c7ab55b61483b22dcbef3094ed"
+  },
+  {
+    "file": "wdentity-reading-6.json.gz",
+    "sha256": "dd98f688d9cfaa6db1e24d6ea8fbd74bdc52af12abfae2d7520ae2d5fdf6f061"
+  },
+  {
+    "file": "wdentity-reading-7.json.gz",
+    "sha256": "836c3e496b8c4c39c0ae3599fc0a106883fc2d26c5299dcd4e13f21b71413d00"
+  },
+  {
+    "file": "wdentity-reading-8.json.gz",
+    "sha256": "8d4e3bce76b8cfe4f48ad2be14c762221478203faa8bcb8cf7df4426a5bb0364"
+  },
+  {
+    "file": "wdentity-reading-9.json.gz",
+    "sha256": "08cead069024e6e7de25822cba4fb85cea91565a780e046a8eca8766a91c5ca4"
+  },
+  {
+    "file": "wdentity-reading-a.json.gz",
+    "sha256": "b18d6a140587251f655693885e8fa757f6b6a04ab6273b1ff095989d1b0b7cbf"
+  },
+  {
+    "file": "wdentity-reading-b.json.gz",
+    "sha256": "febb9dc44725511295851bf593e64a410fb3bdc754a5bf847ea9f4d481aa28f1"
+  },
+  {
+    "file": "wdentity-reading-c.json.gz",
+    "sha256": "a7c365cf8bfc016c0241da0c7c1fa7bd9861f868db54c56cee2d941247f82e6b"
+  },
+  {
+    "file": "wdentity-reading-d.json.gz",
+    "sha256": "e7ee442ad65c71916857c1ed5c979b8f59956526790396bc5acb1b4289144ef1"
+  },
+  {
+    "file": "wdentity-reading-e.json.gz",
+    "sha256": "d8e66484147f897646041268bb07369750500ebcf4ef71a74e08a4c4e136be71"
+  },
+  {
+    "file": "wdentity-reading-f.json.gz",
+    "sha256": "22cdc051316af3bb4f1a2b0df4dafecdc1c41eea03cf709b4fa395f169fda692"
+  },
+  {
     "file": "wdentity-sports-0.json.gz",
     "sha256": "07d4cf276ba84fc702b4ab307135316aa372d76227ec956d671c17a524ac056b"
   },
@@ -2066,6 +2578,70 @@
   {
     "file": "wdentity-sports-f.json.gz",
     "sha256": "6f6cfcce565443f4e25f7124bb2f15980dd7a23e54bb97ff5511edfa13adf364"
+  },
+  {
+    "file": "wdentity-transport-0.json.gz",
+    "sha256": "39f4b38d494f0b66371dc724150602ecc569eef5fe161c1530a6bb4aa7598eac"
+  },
+  {
+    "file": "wdentity-transport-1.json.gz",
+    "sha256": "f3b191a366cca2b60e364e0e9f8548cf06af458bc26e11eca3fe1af2335fec38"
+  },
+  {
+    "file": "wdentity-transport-2.json.gz",
+    "sha256": "4d05189a84212c8608ea76334dd13696b0f5b0438b297af3cfd5b5cb1d72228d"
+  },
+  {
+    "file": "wdentity-transport-3.json.gz",
+    "sha256": "681ebd666769d6ed3357a91e94f8b911c74c3d7bd29a448f46a9781ba30bc22e"
+  },
+  {
+    "file": "wdentity-transport-4.json.gz",
+    "sha256": "abb84be27dcbeccd88f2bf66cf663b90ac7e86325081744a76f5e19f9b556f08"
+  },
+  {
+    "file": "wdentity-transport-5.json.gz",
+    "sha256": "6f99497561de7faafe3c81f38beaf05d28d5d8db123d52f624640e83e7c05027"
+  },
+  {
+    "file": "wdentity-transport-6.json.gz",
+    "sha256": "e9bdf645b8de7e2090a7555581fd196dfc77a93f864c92d9aff7c8ce4ebd43e0"
+  },
+  {
+    "file": "wdentity-transport-7.json.gz",
+    "sha256": "eb55301ea7f7de01789f1fbf9500a60b89d36f9848f76b92e4ad5ca6a9ecf038"
+  },
+  {
+    "file": "wdentity-transport-8.json.gz",
+    "sha256": "718b559f946fc83b6def190feec844f5d20d12931e6d41a813e01f4ac6b0190d"
+  },
+  {
+    "file": "wdentity-transport-9.json.gz",
+    "sha256": "d750f01447f75b201539a71511614209fde1eba08c33233fe34f6270ab6e8423"
+  },
+  {
+    "file": "wdentity-transport-a.json.gz",
+    "sha256": "bf5f22fd63595f39f5a5b9a19319550e7b294faf75d9b5e226d1ad38d9937cb3"
+  },
+  {
+    "file": "wdentity-transport-b.json.gz",
+    "sha256": "f71f924b2c65ba740536e6c6cf46f75ccc83bf8d53ff9a53f221312a9c66373d"
+  },
+  {
+    "file": "wdentity-transport-c.json.gz",
+    "sha256": "f286c5b9ccbdab0b3e6c32450ba9136035d56a51e90ebf0a46a086f1b7e3f4ab"
+  },
+  {
+    "file": "wdentity-transport-d.json.gz",
+    "sha256": "cf39560075b871da6afd45d4dcccde94eebcb571938b08f5dc2b9d10753abd1e"
+  },
+  {
+    "file": "wdentity-transport-e.json.gz",
+    "sha256": "eb96df313fa53d6d2425fd906e313c3e1c30a5438bc1a781575fcf97a4b82d12"
+  },
+  {
+    "file": "wdentity-transport-f.json.gz",
+    "sha256": "3b33c48900f453b7a3420c0e592c5060428bebe9e55e03a77cd2af061a02f7e9"
   },
   {
     "file": "wdentity-travel-0.json.gz",
