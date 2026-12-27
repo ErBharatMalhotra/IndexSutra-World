@@ -4,6 +4,18 @@
     "sha256": "7fd5bab0aa78ef67964c9b48bdcdb5f56e0e2a1a4c2c475139bdac97c812cab2"
   },
   {
+    "file": "amo-general.json.gz",
+    "sha256": "74c3dad3efa6509a98c0f17abcdfa5a35783fcc653192e5a116fd66cac5a2900"
+  },
+  {
+    "file": "amo-languages.json.gz",
+    "sha256": "3d5e25802559197ac29d8cf30549907643960ed0e115d85bc05ba785e1cdd4b7"
+  },
+  {
+    "file": "amo-media.json.gz",
+    "sha256": "c3fe713a1a8d81d8abbfa4ce7554cd5a9c8f42cdf6028c5662aa50bb4df0212f"
+  },
+  {
     "file": "apisguru-education.json.gz",
     "sha256": "64d9415e5f84761843c803ed0aae2aa41ade4bb9dc205b1946c2d7625252da46"
   },
