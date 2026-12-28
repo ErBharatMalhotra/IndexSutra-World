@@ -1664,6 +1664,58 @@
     "sha256": "aa6f9ba3be50ace7db0486436d8ac5065df6543d6932bd0b3776e3774595584e"
   },
   {
+    "file": "socrata-arts.json.gz",
+    "sha256": "7f8845366bd0b7d4e978ef45289c2acb7edec6921f8dd68d1ed736c2270faa03"
+  },
+  {
+    "file": "socrata-education.json.gz",
+    "sha256": "3a03a92d61088e24462fb6a8baec8cc04ab46c3a525bce49d64abd5ad8bd825b"
+  },
+  {
+    "file": "socrata-geography.json.gz",
+    "sha256": "979017a4995304b7888ebcf3e143e78159632e2805bac974264d4554b8cc450f"
+  },
+  {
+    "file": "socrata-government.json.gz",
+    "sha256": "95f61254f1a55d9733c299bcd4bc7c4ed06639e332d1e5176f14a2797449d9c5"
+  },
+  {
+    "file": "socrata-history.json.gz",
+    "sha256": "dd39c24dc9f96ac27f767c5d0b418bd4f4b1595f47d146552b16fdfbd9c87d97"
+  },
+  {
+    "file": "socrata-languages.json.gz",
+    "sha256": "487151a38fe922c572c1574e131cfafdfd823e84119e5f65296897f258f0e93c"
+  },
+  {
+    "file": "socrata-law.json.gz",
+    "sha256": "4950b2e4a6c75cdfadd08de4f44a5473f877a68f4767a6f256daafd906ee9db1"
+  },
+  {
+    "file": "socrata-lifestyle.json.gz",
+    "sha256": "c3d3f6183b11e552a020cffff7f809530698467c86ad5ff65a12b7a47f1d034a"
+  },
+  {
+    "file": "socrata-media.json.gz",
+    "sha256": "25b3cdbf47fd07830a14713435e282bc6cbd143974e5fb3faa4bcc5c951c4f64"
+  },
+  {
+    "file": "socrata-reading.json.gz",
+    "sha256": "dc599e23e9d14d8d4029749e686be66572720258043a818b95c8f6a65b09dba8"
+  },
+  {
+    "file": "socrata-sports.json.gz",
+    "sha256": "22102bcbe7f7a50eb4b6b8a68ad3fab7f7df00d662c2ff0023ec35cbcccdcc1e"
+  },
+  {
+    "file": "socrata-transport.json.gz",
+    "sha256": "6ddf5d6dad4e109cf91020442895bfa903e2376ba0b4d462022a7a94f680d701"
+  },
+  {
+    "file": "socrata-travel.json.gz",
+    "sha256": "9706da1d042e7cdde2619c6459e5bb8928079d8284b0dde1eefdd51ee28016e6"
+  },
+  {
     "file": "ukdata-arts.json.gz",
     "sha256": "c8ad9e27a7c5f2d7248137ed7bc26f8585702f9eb82201bbbc2ab5b028a668da"
   },
