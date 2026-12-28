@@ -101,55 +101,55 @@
   },
   {
     "file": "ccarticle-arts.json.gz",
-    "sha256": "64a60ae3cac38f4c971b822a05e9d885c62c2ee017ac43bbec258b0d7b290a5e"
+    "sha256": "ca148342364b3c41f63e93f13c844d6b0be468e346468749b9998397c3c3eb35"
   },
   {
     "file": "ccarticle-education.json.gz",
-    "sha256": "5082b44bf5ca1d8fc8393ac9d871c5757f575527a9542fe7dbbd96fc3ef25e17"
+    "sha256": "b49585af1b65a8aa950664e6d920fd1f777277ee281707f35610a404b3ab418d"
   },
   {
     "file": "ccarticle-general.json.gz",
-    "sha256": "501cd1811b1c3544ad4b04912442ad0b32a13659fef647c2fe79f416d15cf89b"
+    "sha256": "5da0667fabab313681db014163349acca63cec89c34aa1fff822c3aa04c8a23e"
   },
   {
     "file": "ccarticle-government.json.gz",
-    "sha256": "2c3b64442db2d983ed22a44d6727a3d7f0c127bfa9c0aca9eceec4c515c779a2"
+    "sha256": "3f16d5bd11b4386f8b18189b6ccb7cfd1c4f7e5e8655e223132bde6fa50d670a"
   },
   {
     "file": "ccarticle-history.json.gz",
-    "sha256": "140e6e50d4109d0c43365550387146e69840b19b20776fdaf88854ca8037f541"
+    "sha256": "794dd952a7cdf61b647119db01b0d3c0af61f1e74373903373dab261f352e2f8"
   },
   {
     "file": "ccarticle-languages.json.gz",
-    "sha256": "8ccab88347a506499135fe7958b8890f98f9e1e0d82d7024ac0841076f15499d"
+    "sha256": "81f6cd531dafe0a4d5515db21d2cd644305f33907481f0f434656ead52e8465d"
   },
   {
     "file": "ccarticle-law.json.gz",
-    "sha256": "a3c80ed1e143d6123e638e8a1e30aedcfd20626d85c5d39bd8a5a5de7970cffd"
+    "sha256": "3df255a87ac1accef7e147b03bb910b9e94f3757d2554fdd15467a5f6b7da590"
   },
   {
     "file": "ccarticle-lifestyle.json.gz",
-    "sha256": "9f3a10714619420ab3babf82dd8d2aa212afed57fdf17ee5258c175d12517e4c"
+    "sha256": "a1b67d62848ef9674aef3669b859622fc2821bfc48f6e0a138da7875a6409576"
   },
   {
     "file": "ccarticle-media.json.gz",
-    "sha256": "f3512ffa1211549b8da4f3d46379bf596e81ded9edd2a3dd7c6241be1eb09400"
+    "sha256": "853900f76b35586013cf9d281953bca2d1cfb4f1df7c636c3d2d364f91ac6ab8"
   },
   {
     "file": "ccarticle-reading.json.gz",
-    "sha256": "0ecf3934311417d6ace833f3cfe768089304943bef4160807d16d969362499d5"
+    "sha256": "5b680f9cf5004c43af03c3692fe4a3feb842aa2a73157515300f10583253144e"
   },
   {
     "file": "ccarticle-sports.json.gz",
-    "sha256": "a090a7fdb3cdc21b6f20a4661ff25e50f4468070cfedb294b259597f79bddaa7"
+    "sha256": "785ae0a7f2f7adba4fe1955f80c27edb5608d6cfe69beccb03635c7d453568bd"
   },
   {
     "file": "ccarticle-transport.json.gz",
-    "sha256": "90ede4c0d87ea85775d582021d6e23d29d08234ea2b18c76526dcc07cf821196"
+    "sha256": "417a107a2027a1ca41b00feff98e19444df0c769f71bcac62b758151e7875482"
   },
   {
     "file": "ccarticle-travel.json.gz",
-    "sha256": "1332da2a663f0ba6a9d0a310cd6453877b367dde760d2d49e732deb0cc2e6d09"
+    "sha256": "7f1a0edb9a8202bbd1ac45307291501cc36c2ad122e2fc3cf692a959762a6652"
   },
   {
     "file": "cran-education.json.gz",
@@ -1461,55 +1461,55 @@
   },
   {
     "file": "oawork-arts.json.gz",
-    "sha256": "75783b2aedb1d61949ad45f9a4039d9e26915ede9e33905d89bc41396949ab70"
+    "sha256": "f95a33db1f0822110bb0bf450c3f107dbeffdd0761655807e40165389136994d"
   },
   {
     "file": "oawork-education.json.gz",
-    "sha256": "c5cb04a853a4685992890d6b606c2f9e2d0ab3aa5d706323df7f9c89ec3fb7fd"
+    "sha256": "8c373f9447a4ea05c8effddfe04192834a7617804504f0e089009066efc97ab5"
   },
   {
     "file": "oawork-general.json.gz",
-    "sha256": "f63437d0e3c9dc80ee6bb73e2dcdb844390115c30ce6d3d1784355e6d33857a2"
+    "sha256": "0eb1d3d03121e182128713c63aef57ad5aae7e3be55912ce264a0b168c591e5d"
   },
   {
     "file": "oawork-geography.json.gz",
-    "sha256": "d014b6597fc76ddf05eb9730ea93ce2362a868dd838d8be6aa721e6567a615d2"
+    "sha256": "bdcf0cdc626e1ebf93f53333d9caf03969e790edddfce88320e332fc8f06176d"
   },
   {
     "file": "oawork-government.json.gz",
-    "sha256": "b84bad5754c99d8575a103b46cacf2b150c88422b16bca9c0a55ae0843bab39e"
+    "sha256": "673f230a32e00837a48d7dd0ffb975c9aa1b645cf6bb0dd880d166d3b107d8f0"
   },
   {
     "file": "oawork-history.json.gz",
-    "sha256": "1b69c226063a6c40868e6cb9e8181429d10a2817dbbcbbdf853170689083c7cf"
+    "sha256": "2d27928044485f88e64e22a4aca3f1ffb5576ad65785691dbadf3c0bde013bc4"
   },
   {
     "file": "oawork-languages.json.gz",
-    "sha256": "9606cefbf139a1ddd8b486d9065617c1f532e325533f748b2197f140c06da925"
+    "sha256": "3fe00dde18e92d161493617f08bc884178c6ae21afebb2dc8fdd5bfed0382879"
   },
   {
     "file": "oawork-law.json.gz",
-    "sha256": "30a517efbf0464008df3cf03f764f291fa49c2bb9f58d791f3bf93b2798dc045"
+    "sha256": "8a86ec20a5030f956f6c464113200ce84057b150cb34e36c0d286d3261167e60"
   },
   {
     "file": "oawork-media.json.gz",
-    "sha256": "4c2a4a5c9a8edb7b8b61534db55d4897f1c8130a7bd2a745104c572812fa34d5"
+    "sha256": "c4b5a7f2a53c652cec272d813501ef43fbdf1cebba33089fae26b7b45162bee0"
   },
   {
     "file": "oawork-reading.json.gz",
-    "sha256": "c56f899a7c18e6191693ffb451fa1b1ab8594ce29cdafe150c1e1f64e07f06b6"
+    "sha256": "5ba4694f16494b7564dcb7f460ee545ade4fd6e3effc18d3fbd35c0c4638e13c"
   },
   {
     "file": "oawork-sports.json.gz",
-    "sha256": "e8490c72ccdad756ccecc3974a8c65f7afbfa5afce47839817ea013cfdafbc68"
+    "sha256": "22293b28e5148699dbfee5212f74db79491bb52220e4cdc1638849c43d4715de"
   },
   {
     "file": "oawork-transport.json.gz",
-    "sha256": "874fba5de7d891e16756651f908ef7e6f2586ba39c1d1db3b77bcfae8c7e7c8a"
+    "sha256": "6aa392502b14fff4bd1acde0e9dea951c5c95e3fd80ec78922442bc263a92bbb"
   },
   {
     "file": "oawork-travel.json.gz",
-    "sha256": "33b3363a4c70166bdfdcc0d338f990034d17f90f6633116b43b35cbb0e139454"
+    "sha256": "d41740545ce25450391a345cb2d3b4bd78b6ac7517890733de95768e275606e6"
   },
   {
     "file": "olwork-arts.json.gz",
