@@ -121,7 +121,7 @@
   },
   {
     "file": "ccarticle-languages.json.gz",
-    "sha256": "0730e67708debaa6fa68ef87870ea9db544b235ee1cae07bbf787a542f00361f"
+    "sha256": "81f6cd531dafe0a4d5515db21d2cd644305f33907481f0f434656ead52e8465d"
   },
   {
     "file": "ccarticle-law.json.gz",
@@ -382,6 +382,10 @@
   {
     "file": "fdroid-media.json.gz",
     "sha256": "cfa23fe3986fabed7877fab5be933e77cc071e9cf60774976b4002cbbd368ec6"
+  },
+  {
+    "file": "iana-media-media.json.gz",
+    "sha256": "803c0228fa7df49083505b8df3e0f606d205405bade75bdf962bf935fc2258ef"
   },
   {
     "file": "mbartist-00.json.gz",
