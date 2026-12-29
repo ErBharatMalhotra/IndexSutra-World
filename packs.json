@@ -1413,7 +1413,7 @@
   },
   {
     "file": "npm-education.json.gz",
-    "sha256": "bcaebb2a882313aea3e404b6e8d7cb9985a1d90a2dbd7d72594999f8e5ba4972"
+    "sha256": "8d2ded77da4e5c3d72a81c527c4466017a0b5cd3232347809921305e3ef0dc80"
   },
   {
     "file": "npm-languages.json.gz",
@@ -1421,7 +1421,7 @@
   },
   {
     "file": "npm-media.json.gz",
-    "sha256": "e5d7ef985cd29806babd6b428d6480ec4fc10194c7baf72517194c644cc7bc75"
+    "sha256": "a1886afb4eabb63e494caa2d71ed6b5541d468c6b37d8b2a43ac87237f23a3c3"
   },
   {
     "file": "oajournal-arts.json.gz",
