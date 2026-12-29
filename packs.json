@@ -1636,6 +1636,10 @@
     "sha256": "142bd90c1e28824e9ce8e86ef111a0b397e207bfadc607133ebcd4bd3d160bd6"
   },
   {
+    "file": "openfootball-sports.json.gz",
+    "sha256": "c2ee83e0d713f11fb61511819b2f15adca332a7ab0d8a7a16122efad0b9b3f91"
+  },
+  {
     "file": "ourairports-af.json.gz",
     "sha256": "2805d9d972131aa0e8eb27f02734325b98be76a5f853b6ff67a369c87db28b85"
   },
