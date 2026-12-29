@@ -152,6 +152,10 @@
     "sha256": "7f1a0edb9a8202bbd1ac45307291501cc36c2ad122e2fc3cf692a959762a6652"
   },
   {
+    "file": "cleveland-artworks.json.gz",
+    "sha256": "8e40efa32163dfb488fc56a47a4476e6058cb3e03f190b8f65a2570523506b31"
+  },
+  {
     "file": "cran-education.json.gz",
     "sha256": "bfb943fb42fa456640933a741f2fc3b6f64ca5540eec0f5ca3e08f776e48eb51"
   },
