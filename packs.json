@@ -1412,6 +1412,18 @@
     "sha256": "7ad2f8430fc91b58e247ff2b16de8ee5adf5f6264652b45c4bc366db61a1ab08"
   },
   {
+    "file": "npm-education.json.gz",
+    "sha256": "bcaebb2a882313aea3e404b6e8d7cb9985a1d90a2dbd7d72594999f8e5ba4972"
+  },
+  {
+    "file": "npm-languages.json.gz",
+    "sha256": "03c8d43717f7c7d57c99bd953f1ef0fd39edb9853c81cc14855fb522562d73e3"
+  },
+  {
+    "file": "npm-media.json.gz",
+    "sha256": "e5d7ef985cd29806babd6b428d6480ec4fc10194c7baf72517194c644cc7bc75"
+  },
+  {
     "file": "oajournal-arts.json.gz",
     "sha256": "e0ae5c35ed0ad690b1625c6c0283c6c565dd6868e57cd0776bc50a1fa8d064d4"
   },
