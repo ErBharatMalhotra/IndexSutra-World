@@ -125,7 +125,7 @@
   },
   {
     "file": "ccarticle-law.json.gz",
-    "sha256": "3df255a87ac1accef7e147b03bb910b9e94f3757d2554fdd15467a5f6b7da590"
+    "sha256": "99653e41b94b0336dfbe122656f5dd8bfea191f0a2cea1fd764318ba29a6f779"
   },
   {
     "file": "ccarticle-lifestyle.json.gz",
@@ -1501,7 +1501,7 @@
   },
   {
     "file": "oawork-history.json.gz",
-    "sha256": "2d27928044485f88e64e22a4aca3f1ffb5576ad65785691dbadf3c0bde013bc4"
+    "sha256": "e8d4969d66102adb9c9af9bc21170aa00d99cc8d3a521e30a96f05e3360f996e"
   },
   {
     "file": "oawork-languages.json.gz",
@@ -1517,7 +1517,7 @@
   },
   {
     "file": "oawork-reading.json.gz",
-    "sha256": "5ba4694f16494b7564dcb7f460ee545ade4fd6e3effc18d3fbd35c0c4638e13c"
+    "sha256": "fcc6d895fb26ead54e446acb2171bcf6a5a21b0e889b7cfa1653978040bb4c03"
   },
   {
     "file": "oawork-sports.json.gz",
