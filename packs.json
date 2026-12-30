@@ -388,6 +388,18 @@
     "sha256": "cfa23fe3986fabed7877fab5be933e77cc071e9cf60774976b4002cbbd368ec6"
   },
   {
+    "file": "flathub-education.json.gz",
+    "sha256": "a93806e6e575dcb3b5b2dd8e83211547ca774388bf806d362ec44c290f2c54b6"
+  },
+  {
+    "file": "flathub-general.json.gz",
+    "sha256": "3cb133e8efe2c2319d614391f3a52467a3cd7f1e560443f711589bf985146949"
+  },
+  {
+    "file": "flathub-media.json.gz",
+    "sha256": "68155f3bd8a0c6c52ade11141afd4ea4c52f4c52f6671056157a838dd9b79d03"
+  },
+  {
     "file": "iana-media-media.json.gz",
     "sha256": "803c0228fa7df49083505b8df3e0f606d205405bade75bdf962bf935fc2258ef"
   },
