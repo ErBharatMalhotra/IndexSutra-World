@@ -2004,6 +2004,10 @@
     "sha256": "4acac231d739b0575bfb9737df34b7c2be80623be73430b79f25a1ea3f1830d1"
   },
   {
+    "file": "wb-countries-geography.json.gz",
+    "sha256": "f72baa3def464a133163bc94d1a0854cb8c8afca8c6b791c57461662ed70cada"
+  },
+  {
     "file": "wbcat-education.json.gz",
     "sha256": "682d935002adef35040f7e6f0fd6f5a48c5c9b659930ed42d6ef7746829cd7ed"
   },
