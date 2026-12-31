@@ -2004,6 +2004,22 @@
     "sha256": "54eabd62f5b4c564dd76cb265edcaddf07d644be01e658804ee5690d606e8850"
   },
   {
+    "file": "smithsonian-nmah-04.json.gz",
+    "sha256": "b47eb3a744a33c6109a671d9ee90bd95f22c0af87e37d3a9216263a703a04131"
+  },
+  {
+    "file": "smithsonian-nmah-05.json.gz",
+    "sha256": "67db39d63b38754ad603afbe2a0f544c6c31e658a55436d838e3d3c52d195eaf"
+  },
+  {
+    "file": "smithsonian-nmah-06.json.gz",
+    "sha256": "a674eb07a9e27b167ca20d6f8310c03fcd67ab21d1e7d2d15dad1f4ffede1c12"
+  },
+  {
+    "file": "smithsonian-nmah-07.json.gz",
+    "sha256": "c7bd0f97bd8ae5650be687f5f7bdb8a751adc546c11a3f3783a1b73bf4916bbe"
+  },
+  {
     "file": "smithsonian-nmnheducation-00.json.gz",
     "sha256": "57c9a3e25540b4cc97c011adc19cc6072008e14d0f1eb264466a42ac6b8c9897"
   },
@@ -2018,6 +2034,22 @@
   {
     "file": "smithsonian-nmnheducation-03.json.gz",
     "sha256": "79c0a47eb6affccfa5d559638ddc1a6336d41be0d6c77de6901bda344342061e"
+  },
+  {
+    "file": "smithsonian-nmnheducation-04.json.gz",
+    "sha256": "950eadb740fb78be33116a2d359e0c3ba1e54e5d3633a6a1b3bc6899d8170248"
+  },
+  {
+    "file": "smithsonian-nmnheducation-05.json.gz",
+    "sha256": "c7f27a346adc64ae12e5481fff51d48b21e89a24a9f61eea9a80a7d0efc2fe01"
+  },
+  {
+    "file": "smithsonian-nmnheducation-06.json.gz",
+    "sha256": "f819d8773e71d224ac8ebf0cde104cedf0dda27063d94a836f07545de8c0aabb"
+  },
+  {
+    "file": "smithsonian-nmnheducation-07.json.gz",
+    "sha256": "d1baf87c2120c73fb27a7816ebc4ce6041bb617f2ce9c1d30781e00fb477f7ac"
   },
   {
     "file": "smithsonian-npg-00.json.gz",
@@ -2036,6 +2068,22 @@
     "sha256": "f4bc453619bd57d3ba4d26dc424d0e11dce4fb6a9c440a812dce414d6b49cbe8"
   },
   {
+    "file": "smithsonian-npg-04.json.gz",
+    "sha256": "df6173deedb64db74d95c7da4993a0d1d2dfe2ff57df85c5097a6b41da0461a3"
+  },
+  {
+    "file": "smithsonian-npg-05.json.gz",
+    "sha256": "c7abd7a0aeaf17fad275f3288359800e8df43b46397025b5ec267ad832eb0a7e"
+  },
+  {
+    "file": "smithsonian-npg-06.json.gz",
+    "sha256": "764f63f17c40c819090b6e098e2c271803f94b5a58722d3edac8f8f8f9d3ab99"
+  },
+  {
+    "file": "smithsonian-npg-07.json.gz",
+    "sha256": "f8bb327ebc3c656b3982e9f3bbf8aebbbaeb845993ed5d0e6b4f58fde06788f2"
+  },
+  {
     "file": "smithsonian-npm-00.json.gz",
     "sha256": "7a63120bcfdb42fbed0f4fb0ae838b438b2f7ec6a79adad44b585a509cc23fa6"
   },
@@ -2050,6 +2098,22 @@
   {
     "file": "smithsonian-npm-03.json.gz",
     "sha256": "7da665763a6a718149d4c4c2150905e5e978d902c04b3abb0d6efb07a6f7dbdf"
+  },
+  {
+    "file": "smithsonian-npm-04.json.gz",
+    "sha256": "ef68bcdfd83477f7e1cb8889b4a2a862c7f698a2cb494ec214975630c10cee61"
+  },
+  {
+    "file": "smithsonian-npm-05.json.gz",
+    "sha256": "954dba10086caeafbdc99af6b6c06a747b5e96cd675d0259bd7cb421a7d36860"
+  },
+  {
+    "file": "smithsonian-npm-06.json.gz",
+    "sha256": "38abd7dc00791fd8432e447b48e6c84a2f11229069c421cdc375035934946e82"
+  },
+  {
+    "file": "smithsonian-npm-07.json.gz",
+    "sha256": "e9cb582d07e47670fc4532525ccf32a31bbaed3c38897578cf652b8217fd9304"
   },
   {
     "file": "smithsonian-saam-00.json.gz",
@@ -2068,6 +2132,22 @@
     "sha256": "16ff3fad872739d78b7f34c55de0fecac4c25ed3413e4d2e018e64c57181ed19"
   },
   {
+    "file": "smithsonian-saam-04.json.gz",
+    "sha256": "57ab59499be6501e4978a9ea21f381247fcde533ee782e248f0f336679dbee31"
+  },
+  {
+    "file": "smithsonian-saam-05.json.gz",
+    "sha256": "8bf74b7179de5e6a3b1fe58bcec25e6f795f103b765f79e4aab8851d24e7fc3b"
+  },
+  {
+    "file": "smithsonian-saam-06.json.gz",
+    "sha256": "dc703b3d9f8c08a124ade2af64baffa3742077ea7694075a83472d9d835be3e8"
+  },
+  {
+    "file": "smithsonian-saam-07.json.gz",
+    "sha256": "30f1887fab3342a3c03dfdf95042172aff7e6ff66e42930b9d21b7061f89673f"
+  },
+  {
     "file": "smithsonian-sil-00.json.gz",
     "sha256": "6e7bb940c3a12a198d82dd9aa23ef9a9b02110c2d541e5ff0db7831a01eec518"
   },
@@ -2082,6 +2162,22 @@
   {
     "file": "smithsonian-sil-03.json.gz",
     "sha256": "64686e60f8fd979b8581ab42fe45bdfc24c46c560c7572d4bc7879625f08fe3e"
+  },
+  {
+    "file": "smithsonian-sil-04.json.gz",
+    "sha256": "7f189bdb5e1df1764b667e4dd9d1f7e158497d00e814d7b7de21c079ca713d32"
+  },
+  {
+    "file": "smithsonian-sil-05.json.gz",
+    "sha256": "ab557bbae95a201cc39acef191350090534fa67a8856a97331917bbe0c7e29c6"
+  },
+  {
+    "file": "smithsonian-sil-06.json.gz",
+    "sha256": "a6f60618a1c18455af385dfc572f7bd4cb51fe0ba21211d3d129c7fee62ff5bd"
+  },
+  {
+    "file": "smithsonian-sil-07.json.gz",
+    "sha256": "8a12600422839b91a9c17b6f441e819a16ab1f32dde82ef0b0a533bf4d0a1399"
   },
   {
     "file": "socrata-arts.json.gz",
