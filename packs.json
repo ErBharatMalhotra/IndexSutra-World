@@ -4286,5 +4286,197 @@
   {
     "file": "wiki-wiktionary-hi-f.json.gz",
     "sha256": "12df0da66b47b49d990f5da9c06e57f5e3e910665b3fa36bc7b9e7463de7d33c"
+  },
+  {
+    "file": "wordpress-plugins-education-0.json.gz",
+    "sha256": "e47cf4d9b28021e52adcb3a0a2b49f90d05607f8c54068c1275d4934e32b77aa"
+  },
+  {
+    "file": "wordpress-plugins-education-1.json.gz",
+    "sha256": "977b9ecebf33e48cf44318dae9be95817cb648ec956b5193c72fadc96caa4060"
+  },
+  {
+    "file": "wordpress-plugins-education-2.json.gz",
+    "sha256": "b11b3adfcad574a139f57c97515e7c932e14cd8ff6c6d4dda23e0eaaf6413f0f"
+  },
+  {
+    "file": "wordpress-plugins-education-3.json.gz",
+    "sha256": "fdfbbc281131611bef323f38abe08e48c05f2734576fea1e38b924d56ff680f2"
+  },
+  {
+    "file": "wordpress-plugins-education-4.json.gz",
+    "sha256": "b9c8898d031bc17a6bb7bea4d19a9624f7c1a34d248216f5c8e9990a3d759885"
+  },
+  {
+    "file": "wordpress-plugins-education-5.json.gz",
+    "sha256": "d21ed342b093fa03316e6c5699ad04f4a07afdb3e656bc99e821129ae013b131"
+  },
+  {
+    "file": "wordpress-plugins-education-6.json.gz",
+    "sha256": "650e055bac7791df79acf5237348f9bc7c5a5b01054e8ac4e1c1606958d48125"
+  },
+  {
+    "file": "wordpress-plugins-education-7.json.gz",
+    "sha256": "ea0bd4abe0e0e5f64cb8a64fc31270927680d5348c9d08f38c61f6419a88e189"
+  },
+  {
+    "file": "wordpress-plugins-education-8.json.gz",
+    "sha256": "afff7ec147013fd807b99b75532f67b00ca5a5913aef790505f744cef691b8fa"
+  },
+  {
+    "file": "wordpress-plugins-education-9.json.gz",
+    "sha256": "ed425f1886e24fff12a190cc4a50db0581ac16dc0b8dd68cd9635b151e5ac3b4"
+  },
+  {
+    "file": "wordpress-plugins-education-a.json.gz",
+    "sha256": "62f311b75be6f7247f99d8b71d703322391002eb49da264ccc6639bc3ffed8f5"
+  },
+  {
+    "file": "wordpress-plugins-education-b.json.gz",
+    "sha256": "d908f5fd6c6429f26cb3f5bd8a56a89236bdaa73a3b7ac0d741a29aa38af8e7a"
+  },
+  {
+    "file": "wordpress-plugins-education-c.json.gz",
+    "sha256": "4f4dbb83904eadb41422d3619400eb6524621128ab3d23e7f6a34756411cc021"
+  },
+  {
+    "file": "wordpress-plugins-education-d.json.gz",
+    "sha256": "54b2a5b54b6f5ee999d261c46a5252549228feb5031af37e3fa69c61feb792ab"
+  },
+  {
+    "file": "wordpress-plugins-education-e.json.gz",
+    "sha256": "51c380ec94bb89d6bc4f458d40d0248d0401285c8baf0b874db43251e9571f70"
+  },
+  {
+    "file": "wordpress-plugins-education-f.json.gz",
+    "sha256": "6b03346cfed819cd82de6307d147fa4d74170208c842fadf4c7d51349ae83eae"
+  },
+  {
+    "file": "wordpress-plugins-languages-0.json.gz",
+    "sha256": "f4bd57d6144542a2d0e3c56f1f87698ed1dfec60b5ecbf378043a1fd01b05ba9"
+  },
+  {
+    "file": "wordpress-plugins-languages-1.json.gz",
+    "sha256": "a39b9c54e18de7e482f01f5a5b39129c0cb97f806a58efc0ef5fdcad40b2114e"
+  },
+  {
+    "file": "wordpress-plugins-languages-2.json.gz",
+    "sha256": "a11e33db19bd465181e45463c9e4166b05c8702bc11fe387626bddc20170a457"
+  },
+  {
+    "file": "wordpress-plugins-languages-3.json.gz",
+    "sha256": "4512d5973a401125a3f60a909158bc01e672cfaf4412f25f26d20932357625d7"
+  },
+  {
+    "file": "wordpress-plugins-languages-4.json.gz",
+    "sha256": "ecbde1a8aa9c995eb26c3cbdb4bdb7277e1460389b21bae6ddb0e84a12ae0458"
+  },
+  {
+    "file": "wordpress-plugins-languages-5.json.gz",
+    "sha256": "c8c9fa7e8a0dee959a570665328493d3d0dae16a64a957128f9d568b3ce3e2ef"
+  },
+  {
+    "file": "wordpress-plugins-languages-6.json.gz",
+    "sha256": "2ce5deda19c77fdec5afaa7c4c2b023c7f7f3507b9edc62b9ccd34e08f8a1778"
+  },
+  {
+    "file": "wordpress-plugins-languages-7.json.gz",
+    "sha256": "4259a922e288a440fe6bf5a7961558ceac9436357ad2b4678c84212e684bd9cf"
+  },
+  {
+    "file": "wordpress-plugins-languages-8.json.gz",
+    "sha256": "b9c44637dc7c2a03897c52e15bc8d5eebe79e0c2358b140df42308d97e287670"
+  },
+  {
+    "file": "wordpress-plugins-languages-9.json.gz",
+    "sha256": "b72740c1b869d82545899b5bea647f81410502eda41e128901d26e6078475a58"
+  },
+  {
+    "file": "wordpress-plugins-languages-a.json.gz",
+    "sha256": "a5b9363f0a943549331e0c78c1541a568badcc0b9366bb53e26b28e55a5129fb"
+  },
+  {
+    "file": "wordpress-plugins-languages-b.json.gz",
+    "sha256": "971adc439146aaac1e54533113fb74c62fbdb46034e02686c4153bb3a617fedc"
+  },
+  {
+    "file": "wordpress-plugins-languages-c.json.gz",
+    "sha256": "33782d326c580b7c1129e4dcb0a71ef65024f2530dff6f4e7baed152d993c419"
+  },
+  {
+    "file": "wordpress-plugins-languages-d.json.gz",
+    "sha256": "0842a64dd46afdcbaceff1590538b7c6c82da682b4b52ddf8b50eb770847462c"
+  },
+  {
+    "file": "wordpress-plugins-languages-e.json.gz",
+    "sha256": "80f52d96d7adf6788bffc4e23cad82b81da67190d482c969e0bced82f5dd8e83"
+  },
+  {
+    "file": "wordpress-plugins-languages-f.json.gz",
+    "sha256": "b9e83aed7c0fafd97f502e2610ebc477e86e372c6d1b16079f732009a8850dba"
+  },
+  {
+    "file": "wordpress-plugins-media-0.json.gz",
+    "sha256": "c46175d6950c3b092c4a2c9fb83b3beb6e83aa6fd8310029570bb4d7b97f7d27"
+  },
+  {
+    "file": "wordpress-plugins-media-1.json.gz",
+    "sha256": "7c3c62c237be19af38cc38e814658d98c118cedbaff63c0ffaa0ed6cb3c1a505"
+  },
+  {
+    "file": "wordpress-plugins-media-2.json.gz",
+    "sha256": "10a96ce98a27f0894d5fe426c8918cc1043f1c2d31d1ce0b710d7b77ca4536c8"
+  },
+  {
+    "file": "wordpress-plugins-media-3.json.gz",
+    "sha256": "d9be3a2c16a3ccb693e026060bafa7ea69172e4480f7196ba81ffa139eada07c"
+  },
+  {
+    "file": "wordpress-plugins-media-4.json.gz",
+    "sha256": "42daccc495efa6763735165bcec31ef70833cf62620eef2fd5a6d41ff32f4038"
+  },
+  {
+    "file": "wordpress-plugins-media-5.json.gz",
+    "sha256": "04a17b1876c3b3248ed76d72158f83abf02434f20cae0b516ce482273ba0cc9c"
+  },
+  {
+    "file": "wordpress-plugins-media-6.json.gz",
+    "sha256": "817931a524c42ab8bc52ac7ce10c9dab4740fcf9010de29f393adeb129750505"
+  },
+  {
+    "file": "wordpress-plugins-media-7.json.gz",
+    "sha256": "12e19277cfc358e7c360a262ad2aee642b5e4724c5182e7afdeb6a6b8fa059e2"
+  },
+  {
+    "file": "wordpress-plugins-media-8.json.gz",
+    "sha256": "ef999addfe5ce905c98acb65cb87bd61f251955b2b3eaf1bb82267e3c8252ba3"
+  },
+  {
+    "file": "wordpress-plugins-media-9.json.gz",
+    "sha256": "f0079984d21b889f4ddeadc930d84f9cfc3ad9e3c82d6c90dfe37e3aa1f90873"
+  },
+  {
+    "file": "wordpress-plugins-media-a.json.gz",
+    "sha256": "b42424aeeb24dcf5b2eeaa3979a86b64caabfbdde592d885892fd98b15105306"
+  },
+  {
+    "file": "wordpress-plugins-media-b.json.gz",
+    "sha256": "17678a763bcb11bb3089cbea16174a26ab88f077f6cd1fed4808e9b2f1b64435"
+  },
+  {
+    "file": "wordpress-plugins-media-c.json.gz",
+    "sha256": "fffb7374c0dc04432d0bbd79de3e667e69cef6d435c4e237957bc227e127360c"
+  },
+  {
+    "file": "wordpress-plugins-media-d.json.gz",
+    "sha256": "2a0f09e129e94de92c6d218dba318be01b5028bc635b7b3cb0cc793880a24efe"
+  },
+  {
+    "file": "wordpress-plugins-media-e.json.gz",
+    "sha256": "d483933e8fae6da9341a32806e2adac633120b4a1bc2a6f44859fe7c2b3b8518"
+  },
+  {
+    "file": "wordpress-plugins-media-f.json.gz",
+    "sha256": "ce178527d78fb4ba7b675fe85b010b5d248b1c583b57a00e93446d5c6dc13d66"
   }
 ]
