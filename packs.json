@@ -2053,7 +2053,7 @@
   },
   {
     "file": "wdentity-arts-2.json.gz",
-    "sha256": "0fd376f3f6656c1f8f851964a37bd22232a8aac7f822c8116d05f913fac4cbaa"
+    "sha256": "717d715e0b2ae04eda3b8e3fcd0ab679ebe7abe006cf6bf6abfb1ad0bf2e2a7e"
   },
   {
     "file": "wdentity-arts-3.json.gz",
@@ -2061,7 +2061,7 @@
   },
   {
     "file": "wdentity-arts-4.json.gz",
-    "sha256": "9bec4fbd93bab389d6317b08d8279f1a3ab544a9b42cf57cc30a93156a9f64ec"
+    "sha256": "c64f7a3fbefade958a0b5829b13d0a93f520554eea5a45241f8de6cd5dcdc82c"
   },
   {
     "file": "wdentity-arts-5.json.gz",
@@ -2125,7 +2125,7 @@
   },
   {
     "file": "wdentity-education-4.json.gz",
-    "sha256": "6a415544c9efeac9435dac0832dee61443386e74bc18cfdac5a2fe387fa49fe4"
+    "sha256": "d95085a54767f9284691d8da153e887e281bf78990180bb605aa5959cae89760"
   },
   {
     "file": "wdentity-education-5.json.gz",
@@ -2237,67 +2237,67 @@
   },
   {
     "file": "wdentity-geography-0.json.gz",
-    "sha256": "7191d5b9b1c0f4680f5e3ef2cfd8085ae492fede4adb575f9f9db54dfb60c314"
+    "sha256": "ce5e08732c28dee65af700a62ed85f1bdff227d898d3a8aa8bd6ba44cc0f3f41"
   },
   {
     "file": "wdentity-geography-1.json.gz",
-    "sha256": "25674eb967d563dc8233951e87120b29061fc3b65750fa0dd665664d5c558515"
+    "sha256": "b8655d5c865503e31ecfd34412068df846daa7fb47538b3182d6cce338e4cc1a"
   },
   {
     "file": "wdentity-geography-2.json.gz",
-    "sha256": "8585efb251a02050050b8195f74f2a0a76c14be886259499b3ec75f54cc41194"
+    "sha256": "5c1604dd9485b4af618e6f1eccc62ff00b3c6cce41afa4f1992db33055c49f19"
   },
   {
     "file": "wdentity-geography-3.json.gz",
-    "sha256": "a3f10b1f28a1a26d39cc9be1089637e45f1ef5b8a5bfba0d4bdc7a892f2ebe42"
+    "sha256": "6c84e907106783fd2f02479e843a7888bc69ac473df1f771082f2058dbcbbe22"
   },
   {
     "file": "wdentity-geography-4.json.gz",
-    "sha256": "d54f487182a31d0f0f1363d026fe1103061e4fe3f23e8a766a2b0428c29838a8"
+    "sha256": "b7aa7360ca68b2d8b869b156851e53b42eb17c928ae993653ceb7aa1eac2abcd"
   },
   {
     "file": "wdentity-geography-5.json.gz",
-    "sha256": "e360f625e74c4c86dd7496711decb3976c35663dc8c7dff06855a0407411d814"
+    "sha256": "a6d7551b9b8efa5873edacac4cf3491fb474d1cad5104920d444248adb06798f"
   },
   {
     "file": "wdentity-geography-6.json.gz",
-    "sha256": "4e999d99ef4b87cd3d8ff77513483099df085be6383ea435f328e253012cdfca"
+    "sha256": "71b50e62fd0ec580f75d75d50543d03a60a5c705c47d4057b3929276fd3dbbfe"
   },
   {
     "file": "wdentity-geography-7.json.gz",
-    "sha256": "5987e14f1e0ca14661f7b5ee6b4cf19c505d3f46405be8d74127615363588175"
+    "sha256": "6fa53fdaf06663fe505abcc50024c9177a0a7c1fce060b511245527bd9698426"
   },
   {
     "file": "wdentity-geography-8.json.gz",
-    "sha256": "13aed2bcfa902999834b304df06a60bee0410db507462ff0a174d97fdba1400d"
+    "sha256": "23b5f209cce013b48025047bbc1e93d728f89b7ec72e8a6dd21b1327cd5e4b61"
   },
   {
     "file": "wdentity-geography-9.json.gz",
-    "sha256": "dffe8e4dfd0087dc8857a732f5d6db4cd3cbb2909729613e39eab4d10d45108c"
+    "sha256": "eb4c612b6649d5e73f1b9a74551fd00f5bfc5ca7895f21631c9273ab19d41200"
   },
   {
     "file": "wdentity-geography-a.json.gz",
-    "sha256": "e4b20c7119f06d10bc68d8fe193adb40ecd4b31ea72997c6005ce9619ac2d92e"
+    "sha256": "b586f9968a7619723bd1275d34c344d522bd144de19123d72702f1452a5b65db"
   },
   {
     "file": "wdentity-geography-b.json.gz",
-    "sha256": "cb5a1a439f4f3fd9d367a36c7db653b7392f315cf10560bd44476df8b94e0678"
+    "sha256": "88de9b2ef261d5ea42e4a032e8911c9e63421eea41c4a9cd74379c39f0630cfd"
   },
   {
     "file": "wdentity-geography-c.json.gz",
-    "sha256": "538b82bc8731e0e1ab6a985df2edf2b70d7a7ead6e3dc2f35bbb952cb91a98e7"
+    "sha256": "5e709bdae4c3f43cc527f9c990754e6422afef47d6bded9f0411d517f12076e3"
   },
   {
     "file": "wdentity-geography-d.json.gz",
-    "sha256": "f274707bf297f768134a5f81ec9715f9628a7cc8f4fc1530a2682f8a2908cf65"
+    "sha256": "1a933d9e3a944156fbda47db7fcd4926bc4742f547dbe434b03367d3d3f7eec0"
   },
   {
     "file": "wdentity-geography-e.json.gz",
-    "sha256": "896632f01713c68bbb603db4465ea3f7e243574425193a1373e1e80dd175d597"
+    "sha256": "c2996a96a4b98c1505749e9f14b5a034e0eb9de0085008779a3b7565e31a5f76"
   },
   {
     "file": "wdentity-geography-f.json.gz",
-    "sha256": "09774c147630bd562139ca49c8e8abd4743e157c740eacb6dcb62e2471d8aad3"
+    "sha256": "a41b08a50bd21c9de2ae9f0b15bb0d9ce4057f25a90155cb527bf7ca489f0249"
   },
   {
     "file": "wdentity-government-0.json.gz",
@@ -2365,11 +2365,11 @@
   },
   {
     "file": "wdentity-history-0.json.gz",
-    "sha256": "2cd4ff9c6f3b0df948f128c82c1cc815e6ac472540c83fae9316b43d519e7ff6"
+    "sha256": "dc2070fce4108659db68aa3fd9e5c7eeaeac706aec7e0d7e13e6964fff438427"
   },
   {
     "file": "wdentity-history-1.json.gz",
-    "sha256": "89e684d2b2554e760b62364508079ce54ed2363abf9d513e974598eeb1894a1d"
+    "sha256": "cad366e974109025da191d79e955c5e1cba4a210f31bfea1065bffbb72cf0a64"
   },
   {
     "file": "wdentity-history-2.json.gz",
@@ -2377,23 +2377,23 @@
   },
   {
     "file": "wdentity-history-3.json.gz",
-    "sha256": "3cde510b3672fd17ee9786f64dd992f1b2f30fb53fd5e69d31848df94e630a5d"
+    "sha256": "91133685cbc63533e31cc61bfaf2f71d0e1e47dffea45c1d1fcda57b170a217b"
   },
   {
     "file": "wdentity-history-4.json.gz",
-    "sha256": "713fa35221690874994d3374a4ec8c5bb335e658962f0265710d8a9b6be52b50"
+    "sha256": "7fc20e431955ec00a2d00a4eaa05e72a3c07f11ae1ab277f381a0215d898e673"
   },
   {
     "file": "wdentity-history-5.json.gz",
-    "sha256": "7e85e62d3d790bff7af3e390292531c21e72c3570473a3dd93d6c4e13503ecb7"
+    "sha256": "e39b6f834f182b8d21a21d458920c171c98763a15c96f91e3e4338fccf10cb2e"
   },
   {
     "file": "wdentity-history-6.json.gz",
-    "sha256": "07ad8759d543e7cd18f19980aff16ff456a61d56d0293a91c3a63ea226dd6fd4"
+    "sha256": "d108990ac14e6b741fc6307bb51f17ffef2ed3d4cda612e498f6629d219b8318"
   },
   {
     "file": "wdentity-history-7.json.gz",
-    "sha256": "513365784d0f01ae809150d1c48ded1e3a29dfcc7d07a8c9b1a9cae99ed0e132"
+    "sha256": "475f4b1e2eb26bcd7961ed4eaa4fa33219cafceaba1d73a1b18781924cf77566"
   },
   {
     "file": "wdentity-history-8.json.gz",
@@ -2401,31 +2401,31 @@
   },
   {
     "file": "wdentity-history-9.json.gz",
-    "sha256": "208db271705f5388db71624b985071c0439fcf643b663f6f85bf757fc66fb3fc"
+    "sha256": "2887337b9b5c8ea8f0f78ab1c3d7d7facbaf5464d30f0dc7fb3289128f186415"
   },
   {
     "file": "wdentity-history-a.json.gz",
-    "sha256": "2a85a4561eba67bbbeff80593c6e47d9035d680c4892d11985af50809dabcd54"
+    "sha256": "37862a8d7ff3822aceda6c239e2eed418a4f314a3dd93a3894a2f1b7d8a21f7d"
   },
   {
     "file": "wdentity-history-b.json.gz",
-    "sha256": "d5e239e8e0634d8dfb7ea4765de8b930ead767b45aa3c276b76b4d75bce38517"
+    "sha256": "5dfa2eda66a535466d81949174ff8df28618505bde2ad33fea0da9c8f1ee1f1b"
   },
   {
     "file": "wdentity-history-c.json.gz",
-    "sha256": "5f535cd80c188b847a7c9c2cdf0021703f996064fdf226d6fdaf33eff6219387"
+    "sha256": "da1135e2ca3a28c9c9b4f3844b8538f491df760c492c531c45af46c7da17291e"
   },
   {
     "file": "wdentity-history-d.json.gz",
-    "sha256": "4c160d3f054efd65c22c89cbed68b33d213764af17e8cd56d6cde1b4e1e8e17e"
+    "sha256": "84c315609774625e3fd82b5ea89c81d938ae04142f824202e42fd1e4be06eec0"
   },
   {
     "file": "wdentity-history-e.json.gz",
-    "sha256": "8fa507ad3c64c9c769c8a586100e0e182a285733878a6bbc70d0c092a8b73e13"
+    "sha256": "6465b987ca26e5eb87986572eac841a01c7efd03684a06f9234f993c95438637"
   },
   {
     "file": "wdentity-history-f.json.gz",
-    "sha256": "39b59ef63f2d78d9d1720a1a47afbf6b091cd9c6787a6911e451f4ce34f17066"
+    "sha256": "13d444ae502f0474f9f7035d6831db88aa036a31a1edfd47f7f9960327fa8ba8"
   },
   {
     "file": "wdentity-languages-0.json.gz",
