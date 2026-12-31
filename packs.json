@@ -400,6 +400,18 @@
     "sha256": "813ce75ceb94414259db65d887c229e64a8514aa60096477714a657c66ed3abd"
   },
   {
+    "file": "ha-integrations-lifestyle.json.gz",
+    "sha256": "7ba9529c0080c7e7b6ec16e243e3f080111bb6e61fe8d2e6fe0bfff961b244a0"
+  },
+  {
+    "file": "ha-integrations-media.json.gz",
+    "sha256": "24c5dd6d6cc672dfeb7ebcb34bd5e1a4a069062d22d1d2ab8a930eb6624661fe"
+  },
+  {
+    "file": "ha-integrations-transport.json.gz",
+    "sha256": "20ec79b1ef557dac6cf44e15e4c180af115955f42ee86cc8aaaeb120c25fdd7c"
+  },
+  {
     "file": "iana-media-media.json.gz",
     "sha256": "803c0228fa7df49083505b8df3e0f606d205405bade75bdf962bf935fc2258ef"
   },
