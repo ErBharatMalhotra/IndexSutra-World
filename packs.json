@@ -1716,6 +1716,26 @@
     "sha256": "7ad2f8430fc91b58e247ff2b16de8ee5adf5f6264652b45c4bc366db61a1ab08"
   },
   {
+    "file": "mit-ocw-education.json.gz",
+    "sha256": "b8e1eba10051654233faf96356feeadb71e2db4b9fad591aba402b9370279ead"
+  },
+  {
+    "file": "mit-ocw-government.json.gz",
+    "sha256": "4331b9ce1b626adf95621904ab762947929d388b5ad15c315a10de0b6d67bb09"
+  },
+  {
+    "file": "mit-ocw-history.json.gz",
+    "sha256": "5a1ed42bba5e1f2af854f8661c3f3d8fe02545323f5bf2ce4e42df8d9b936487"
+  },
+  {
+    "file": "mit-ocw-languages.json.gz",
+    "sha256": "bf5b3a15b6011268d106037ec5844f2a668966e48aa73ac48dcaf44615ba8d9c"
+  },
+  {
+    "file": "mit-ocw-reading.json.gz",
+    "sha256": "5e99634c006953d02a8997b7110164997ad53fa14addd92fa73402f68006dd45"
+  },
+  {
     "file": "npm-education.json.gz",
     "sha256": "8d2ded77da4e5c3d72a81c527c4466017a0b5cd3232347809921305e3ef0dc80"
   },
