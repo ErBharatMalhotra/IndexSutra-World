@@ -1945,7 +1945,23 @@
   },
   {
     "file": "openstax-education.json.gz",
-    "sha256": "86aadb8e452fe9c121c9c78b03bf72e7e7f66f901d2c2a5e1e5ac419d4aff404"
+    "sha256": "b56170926ecc4b282eae0db76ff1207a055765a64a017257d622d014dcb5dce2"
+  },
+  {
+    "file": "openstax-government.json.gz",
+    "sha256": "adc6f2912bdb3ad63eb9aca5a521a701f89783e8c04c8e42250b2b1d605d213d"
+  },
+  {
+    "file": "openstax-history.json.gz",
+    "sha256": "041116ba31bc6bd9fe98e38e52836fdd9ce183c0ff79a16db662cee402b8f80b"
+  },
+  {
+    "file": "openstax-languages.json.gz",
+    "sha256": "d9f7c063f2c673e341835ee75a55986e82c97f625bca3f1a622bcd3227c1d2a4"
+  },
+  {
+    "file": "openstax-law.json.gz",
+    "sha256": "5638fa845ed51d5236b8fda492aa4bd52d32e51dc88a182b64019d647a1c3167"
   },
   {
     "file": "ourairports-af.json.gz",
