@@ -1944,6 +1944,10 @@
     "sha256": "c2ee83e0d713f11fb61511819b2f15adca332a7ab0d8a7a16122efad0b9b3f91"
   },
   {
+    "file": "openstax-education.json.gz",
+    "sha256": "86aadb8e452fe9c121c9c78b03bf72e7e7f66f901d2c2a5e1e5ac419d4aff404"
+  },
+  {
     "file": "ourairports-af.json.gz",
     "sha256": "2805d9d972131aa0e8eb27f02734325b98be76a5f853b6ff67a369c87db28b85"
   },
