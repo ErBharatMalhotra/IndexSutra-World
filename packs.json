@@ -416,6 +416,158 @@
     "sha256": "803c0228fa7df49083505b8df3e0f606d205405bade75bdf962bf935fc2258ef"
   },
   {
+    "file": "indiapost-11.json.gz",
+    "sha256": "dbf075e72c97d26afaa55df2fd30c7d19c1aec6ace0b6a4571b9eef9e84f2ffb"
+  },
+  {
+    "file": "indiapost-12.json.gz",
+    "sha256": "e9834467095d91215fc9ebb1f97821be91d07bd8848b04124d56f70e84e291df"
+  },
+  {
+    "file": "indiapost-13.json.gz",
+    "sha256": "ffabb394577c22b799e84f857ca56a9e442655bbdf25a771e8d09e30af5e2773"
+  },
+  {
+    "file": "indiapost-14.json.gz",
+    "sha256": "8caac18ce70c9bf8d108537cf58083ff482f2f3818e6f78d818dec61917b4b19"
+  },
+  {
+    "file": "indiapost-15.json.gz",
+    "sha256": "f2975583eace0e0e796499c2ee4535a77db00c81b059b1069769a9d812a2446e"
+  },
+  {
+    "file": "indiapost-16.json.gz",
+    "sha256": "244103b454c356142ea2caec819a5fd9061e708136920cf6bbee7b30250e9789"
+  },
+  {
+    "file": "indiapost-17.json.gz",
+    "sha256": "29494e8884ba4cf8d2a0c3e92dec51c793e9184118bf1d5cf6759dcea2eec1a0"
+  },
+  {
+    "file": "indiapost-18.json.gz",
+    "sha256": "7bed5eef6945c84b49cd67926cecedb0b0c701e6929fa3d0fb7477c0b1e22850"
+  },
+  {
+    "file": "indiapost-19.json.gz",
+    "sha256": "f3184eee3e861210992a1a45f25207575694c445629a05b7ca5c778c00bcae63"
+  },
+  {
+    "file": "indiapost-20.json.gz",
+    "sha256": "6c8cb2f3aab5c90358882033a96d0e152af5ba4e09bec6ec5584207f410436b0"
+  },
+  {
+    "file": "indiapost-21.json.gz",
+    "sha256": "509302139929204ea7bb0632a9cba544fdb5edbbc0a9988e8fe056a0bbbfcf89"
+  },
+  {
+    "file": "indiapost-22.json.gz",
+    "sha256": "5665a6e5cb1dc7a46fbc3144b0ebc95323140e77ce093b34822a85e063c26478"
+  },
+  {
+    "file": "indiapost-23.json.gz",
+    "sha256": "3555c9824963ff93f1c9b872582cd132df9a5f9219a4600a3001d55299889f5d"
+  },
+  {
+    "file": "indiapost-24.json.gz",
+    "sha256": "0b6ac9d3a82ff79d01629bf4a4727e8bfe1552b5ad529e79f30c9773401ed0b6"
+  },
+  {
+    "file": "indiapost-25.json.gz",
+    "sha256": "3dad6bbb3252d0a368ceae5d9674a2a86fec07ef382b0bccde720ee65927416f"
+  },
+  {
+    "file": "indiapost-26.json.gz",
+    "sha256": "a56641d181bff51a694a388150cc0b838c00547f7fb6fe3c72c6f5e2dc123216"
+  },
+  {
+    "file": "indiapost-27.json.gz",
+    "sha256": "3425b29a9a8ebdd704f3d85cd9c14870b7e49d76cdfbf3dae111d818467067d0"
+  },
+  {
+    "file": "indiapost-28.json.gz",
+    "sha256": "cad2dfcbd6423a77b0b5b906dca9cb1f52e6b9cc771459aa01779b8fc270bef5"
+  },
+  {
+    "file": "indiapost-30.json.gz",
+    "sha256": "cd36dd5bf533adf4c339758f6aadb60b18a498d17b3c2dcb7174f4f547504351"
+  },
+  {
+    "file": "indiapost-31.json.gz",
+    "sha256": "3c1df665a0f989061575b9826e367057f343aa050c4c2c75a74fd68bd3a90465"
+  },
+  {
+    "file": "indiapost-32.json.gz",
+    "sha256": "982c8b02ee193735cf3ec5c20233330edace5573d6ff539d073427b28af933ca"
+  },
+  {
+    "file": "indiapost-33.json.gz",
+    "sha256": "9d6c4230de21242b79dda459d62403b59fa190421a4eff48af1ffd8ddd9e28a1"
+  },
+  {
+    "file": "indiapost-34.json.gz",
+    "sha256": "6132fb8313c0b1d9408be85e2b956e12fb75cee65f4357889c5053d4722c371f"
+  },
+  {
+    "file": "indiapost-36.json.gz",
+    "sha256": "19b20160e0c847d68d68d0ed57ca50d50173b6aa2db1c1194096d9bb8701c12a"
+  },
+  {
+    "file": "indiapost-37.json.gz",
+    "sha256": "625a0faece37f0816c349818a7a21ab817a84da3143cc25f6d12b0bfcb0339a8"
+  },
+  {
+    "file": "indiapost-38.json.gz",
+    "sha256": "cffb15a4bc2f32e5d0bc479246a415373737103a28e9a0b722b9db3fc1500d23"
+  },
+  {
+    "file": "indiapost-39.json.gz",
+    "sha256": "11a23eb832d349e9d4c3fc5125f4c75c27f2454e1e6ff961b6606e1b74a07b0a"
+  },
+  {
+    "file": "indiapost-40.json.gz",
+    "sha256": "1f139ac5c786308dafb87cd37e95152cd6876ea1e0cbf7b77151b56b5024c56b"
+  },
+  {
+    "file": "indiapost-41.json.gz",
+    "sha256": "b6310092b1275deda1d43548036ce9d372ffada7eeeef7dd07cc9f90b942f2f2"
+  },
+  {
+    "file": "indiapost-42.json.gz",
+    "sha256": "9c54f8ba493373b3336985710de18f455fc57d6eb1c4dc1a4ba6963864c737b9"
+  },
+  {
+    "file": "indiapost-43.json.gz",
+    "sha256": "d8ecc836e2d64e8a36274e89844cca8d379c3cfdf42b39bfb72c9ba028206e34"
+  },
+  {
+    "file": "indiapost-44.json.gz",
+    "sha256": "3dff88247a5c3ed51fc7f676f356e275292c5e1742898aa79c57dee6a02f5821"
+  },
+  {
+    "file": "indiapost-45.json.gz",
+    "sha256": "3391f3c72ffc8962550bcfc4d98dba461fd7a2b229661fd76f39bea83960ce32"
+  },
+  {
+    "file": "indiapost-46.json.gz",
+    "sha256": "4321526efa4aad76300531cb30d6ceb777d99428965aafa8680d69538818f7b5"
+  },
+  {
+    "file": "indiapost-47.json.gz",
+    "sha256": "0c3de5e1d7a300eef81d42937d7e0a892e85fba7e9940e1cc22e55c067e571f1"
+  },
+  {
+    "file": "indiapost-48.json.gz",
+    "sha256": "97416639059191a653e849edd5bca9884909b32dad49304a97807f4d83c906d4"
+  },
+  {
+    "file": "indiapost-49.json.gz",
+    "sha256": "2576e05c187e62393e65269a404dae03270d1bf270acc3499cde83f1b9d5d53e"
+  },
+  {
+    "file": "indiapost-50.json.gz",
+    "sha256": "836ba93a77ae794b30302fafd4f64753c3bfd102f52870595a8f916fc44141da"
+  },
+  {
     "file": "mbartist-00.json.gz",
     "sha256": "4d9b67290e11b4a7fcf26c2548738b9883f436a0b1376e92350839cca482da1f"
   },
