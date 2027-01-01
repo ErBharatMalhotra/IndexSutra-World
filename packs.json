@@ -1876,6 +1876,14 @@
     "sha256": "9cc86e4e416f43713ab8a67560e52d41f8bc3bb716c0149f7bcf391c8c45da64"
   },
   {
+    "file": "nyc-athletics.json.gz",
+    "sha256": "5fbc0c62b162e8621d9eeb6e0bf92744db518ad4643ab9b9014d5c47799683cc"
+  },
+  {
+    "file": "nyc-parks.json.gz",
+    "sha256": "4fa82b534ff5d61094cafa67410cd6128f8b71b78d7ff35b8e501a2d14f2cbdb"
+  },
+  {
     "file": "oajournal-arts.json.gz",
     "sha256": "e0ae5c35ed0ad690b1625c6c0283c6c565dd6868e57cd0776bc50a1fa8d064d4"
   },
