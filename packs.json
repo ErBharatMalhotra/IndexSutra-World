@@ -1748,6 +1748,70 @@
     "sha256": "a1886afb4eabb63e494caa2d71ed6b5541d468c6b37d8b2a43ac87237f23a3c3"
   },
   {
+    "file": "nrhp-0.json.gz",
+    "sha256": "2663c931defd6aaed2a02f1669193ea367380f9a6539c3136864efecb676026f"
+  },
+  {
+    "file": "nrhp-1.json.gz",
+    "sha256": "4820c86506ebe8b06bab1e65a9a2f40561392d41e20ec4ddca29cb623314475b"
+  },
+  {
+    "file": "nrhp-2.json.gz",
+    "sha256": "cdb88783ec91efa1738089b87386995fa3ec47c68ed7100b96269eea044c75b4"
+  },
+  {
+    "file": "nrhp-3.json.gz",
+    "sha256": "07602a06b67865d71f24b64d7fc8b50a683d06dba03e056e1f521176ae615e63"
+  },
+  {
+    "file": "nrhp-4.json.gz",
+    "sha256": "52f71e0f09b105cc5d1f58364a2c03cdb26d45ac991a536fcb62f61b72611829"
+  },
+  {
+    "file": "nrhp-5.json.gz",
+    "sha256": "5566d31232d8e10ac72ad7a1d285f46a643b96fcad174ea21523c45f6ea182ea"
+  },
+  {
+    "file": "nrhp-6.json.gz",
+    "sha256": "0efb187d8cbfde054c452bcbd84ba7a040c9bcceef86fd3750978ac8dd019d92"
+  },
+  {
+    "file": "nrhp-7.json.gz",
+    "sha256": "9a21b8aae56e5337ca31327eca78c8cb94fbbb20c8151f28b8144ff60a8c3097"
+  },
+  {
+    "file": "nrhp-8.json.gz",
+    "sha256": "ef3d2737a0294680702f0a4cab86783b3115378d3bd2a683a06c888bf7301fda"
+  },
+  {
+    "file": "nrhp-9.json.gz",
+    "sha256": "00f598a24946347e9c24a316a3a3c581875692d5037227f40205c6cac199b74e"
+  },
+  {
+    "file": "nrhp-a.json.gz",
+    "sha256": "de53ac35ff17ffd2c14737a00ccc633301603761e06ce916f29d6b1a028a137c"
+  },
+  {
+    "file": "nrhp-b.json.gz",
+    "sha256": "f3b89099cad1d9036eb06758ce352cde423d3e2756573ae04a195f753f7ce6e0"
+  },
+  {
+    "file": "nrhp-c.json.gz",
+    "sha256": "8629cd0415a82829f56bdd7f2b6d7a0b187e4139d7f2d139ec0fe7e300c61823"
+  },
+  {
+    "file": "nrhp-d.json.gz",
+    "sha256": "4d41dc93b344d53db44a875dfb2e1aeec2cd8d0b460db4e124331121b70170ea"
+  },
+  {
+    "file": "nrhp-e.json.gz",
+    "sha256": "80387b48ad97408e7bc7a6c7c7833a908a1fc5c2aa25c14151d17daf67f9e2e1"
+  },
+  {
+    "file": "nrhp-f.json.gz",
+    "sha256": "6da39eb00dd2726fcd330a055158ad484b3566983aafe22a29abfff5e80f31ba"
+  },
+  {
     "file": "oajournal-arts.json.gz",
     "sha256": "e0ae5c35ed0ad690b1625c6c0283c6c565dd6868e57cd0776bc50a1fa8d064d4"
   },
