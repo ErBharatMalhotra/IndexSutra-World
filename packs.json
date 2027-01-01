@@ -1749,67 +1749,67 @@
   },
   {
     "file": "nrhp-0.json.gz",
-    "sha256": "2663c931defd6aaed2a02f1669193ea367380f9a6539c3136864efecb676026f"
+    "sha256": "525e4a3a0378c3ca7e043c2e1a7816fe42596d6baf046b82c025ec2690575186"
   },
   {
     "file": "nrhp-1.json.gz",
-    "sha256": "4820c86506ebe8b06bab1e65a9a2f40561392d41e20ec4ddca29cb623314475b"
+    "sha256": "02d8dfbb0285b7b3668e79e9edec2cd913e76282a5dae59ea69fc8c189953150"
   },
   {
     "file": "nrhp-2.json.gz",
-    "sha256": "cdb88783ec91efa1738089b87386995fa3ec47c68ed7100b96269eea044c75b4"
+    "sha256": "b43223f238732319c1518c5cb574bcdd7aab2dbba2c827977369521340d0a695"
   },
   {
     "file": "nrhp-3.json.gz",
-    "sha256": "07602a06b67865d71f24b64d7fc8b50a683d06dba03e056e1f521176ae615e63"
+    "sha256": "717a3d246676fa519c8980cb1d2d4fcbabffe323901e8f85fccff840084dc1ce"
   },
   {
     "file": "nrhp-4.json.gz",
-    "sha256": "52f71e0f09b105cc5d1f58364a2c03cdb26d45ac991a536fcb62f61b72611829"
+    "sha256": "dc745cc98964f970ba1786688c6ab87ea2257726cdb7bc633aa0eb838d8e2d9d"
   },
   {
     "file": "nrhp-5.json.gz",
-    "sha256": "5566d31232d8e10ac72ad7a1d285f46a643b96fcad174ea21523c45f6ea182ea"
+    "sha256": "2c6e664648d3be4586ce0e5c61306f3d5d6ee0bbf7ed72bc6896fda97e2a8db0"
   },
   {
     "file": "nrhp-6.json.gz",
-    "sha256": "0efb187d8cbfde054c452bcbd84ba7a040c9bcceef86fd3750978ac8dd019d92"
+    "sha256": "e119121ad1875ec988e5f6306dea2ebc35e3968ce34c99eba1292dd5c05688cb"
   },
   {
     "file": "nrhp-7.json.gz",
-    "sha256": "9a21b8aae56e5337ca31327eca78c8cb94fbbb20c8151f28b8144ff60a8c3097"
+    "sha256": "5ec0ee9eeb39643ac5146d688dc3fd65d1008872bd21ccd98461006f697b8d2e"
   },
   {
     "file": "nrhp-8.json.gz",
-    "sha256": "ef3d2737a0294680702f0a4cab86783b3115378d3bd2a683a06c888bf7301fda"
+    "sha256": "7de40c83e4d1736a0794114f11851ec77d7feea9b1dd786085ed82a5a86db159"
   },
   {
     "file": "nrhp-9.json.gz",
-    "sha256": "00f598a24946347e9c24a316a3a3c581875692d5037227f40205c6cac199b74e"
+    "sha256": "e3b471c1225df948ab8d98d0e6266c1595086b1ee8f4f52890fd90a1e07a40f9"
   },
   {
     "file": "nrhp-a.json.gz",
-    "sha256": "de53ac35ff17ffd2c14737a00ccc633301603761e06ce916f29d6b1a028a137c"
+    "sha256": "04bfa0bcf6c1396ea1aec3b0680ede8fe0249dcc111bb3b31ee6453d7ab2221c"
   },
   {
     "file": "nrhp-b.json.gz",
-    "sha256": "f3b89099cad1d9036eb06758ce352cde423d3e2756573ae04a195f753f7ce6e0"
+    "sha256": "568ea9d556674490ca225c8dc005346795036ad006d0cc6b154d1f7bdb8fa326"
   },
   {
     "file": "nrhp-c.json.gz",
-    "sha256": "8629cd0415a82829f56bdd7f2b6d7a0b187e4139d7f2d139ec0fe7e300c61823"
+    "sha256": "8c123a7ad7d2d15afed089bd6b1f625215bdd5856bfe2521709afa5ebf3a0cac"
   },
   {
     "file": "nrhp-d.json.gz",
-    "sha256": "4d41dc93b344d53db44a875dfb2e1aeec2cd8d0b460db4e124331121b70170ea"
+    "sha256": "ed225c3834e4d1d57e61d3725e653b3008c2380e2ca22cbff04a1e2c89a48c23"
   },
   {
     "file": "nrhp-e.json.gz",
-    "sha256": "80387b48ad97408e7bc7a6c7c7833a908a1fc5c2aa25c14151d17daf67f9e2e1"
+    "sha256": "3df32be213cd1c8fd2d36fa6c23eb10bb14b135758bdf77f4da800cac877bfe6"
   },
   {
     "file": "nrhp-f.json.gz",
-    "sha256": "6da39eb00dd2726fcd330a055158ad484b3566983aafe22a29abfff5e80f31ba"
+    "sha256": "9cc86e4e416f43713ab8a67560e52d41f8bc3bb716c0149f7bcf391c8c45da64"
   },
   {
     "file": "oajournal-arts.json.gz",
