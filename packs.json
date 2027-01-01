@@ -1736,6 +1736,70 @@
     "sha256": "5e99634c006953d02a8997b7110164997ad53fa14addd92fa73402f68006dd45"
   },
   {
+    "file": "nga-artworks-0.json.gz",
+    "sha256": "2ba5505bdeb336488c9bd67e88323ea82f320f08e3246e5eb84b15c73e301518"
+  },
+  {
+    "file": "nga-artworks-1.json.gz",
+    "sha256": "9abece7b0ce14179ac6f8d35e0feec37cc1d47ed14f29b4205e6af2812c1177c"
+  },
+  {
+    "file": "nga-artworks-2.json.gz",
+    "sha256": "c47500a48e62cf6cc2c4e5a3268e050beddc8930018f36d5c924decfda2b1f34"
+  },
+  {
+    "file": "nga-artworks-3.json.gz",
+    "sha256": "770dc9d5b0ba4fb1f512675b2efd9771b90a9f84d9b5485d51c34bde04c31b80"
+  },
+  {
+    "file": "nga-artworks-4.json.gz",
+    "sha256": "f497e4513aa3a9294558623aee29a8175489a9570bc2331cf77cbc0ce7c64169"
+  },
+  {
+    "file": "nga-artworks-5.json.gz",
+    "sha256": "1b05c7079422ed9e65f0a8ba11f59683a4a97d2257040951806726d307db6752"
+  },
+  {
+    "file": "nga-artworks-6.json.gz",
+    "sha256": "fe31e3705fe2848d2c991fd8c5da15a781664b7375230293075fa084a1b57132"
+  },
+  {
+    "file": "nga-artworks-7.json.gz",
+    "sha256": "5ae1808aedff68d4a6596d2e19696f74a649ec233198c435b12783531e46ee9f"
+  },
+  {
+    "file": "nga-artworks-8.json.gz",
+    "sha256": "23e641b831566e433d1fbbf0b201fb9b17ae3f49f433f4976596b515feb9dcc7"
+  },
+  {
+    "file": "nga-artworks-9.json.gz",
+    "sha256": "65cc2a4fcfedd9b0f1d8b87659cbc13cbc5ed393ba965bf44371b289e60b8f05"
+  },
+  {
+    "file": "nga-artworks-a.json.gz",
+    "sha256": "a065a49445523fda321792721445ffdbc621cd8696d40b4605faafe521fb7b2e"
+  },
+  {
+    "file": "nga-artworks-b.json.gz",
+    "sha256": "1774cbf6fefcf50c5b63df1444a75605df869c2aaf15dfb4d2b9fd05f83f5c8f"
+  },
+  {
+    "file": "nga-artworks-c.json.gz",
+    "sha256": "2c4bdec9f5af91e63928d14815be5a9bf9b9d842fcbc54ec9c03b311d80770ba"
+  },
+  {
+    "file": "nga-artworks-d.json.gz",
+    "sha256": "17d2aaa6434dcc7ab51eb073972272e70c4ec2219d762ba4fc54760f2f3d324c"
+  },
+  {
+    "file": "nga-artworks-e.json.gz",
+    "sha256": "eb382782361db11e8c67bf1c5cb2dedccae0535d255191253b65770803eee5ae"
+  },
+  {
+    "file": "nga-artworks-f.json.gz",
+    "sha256": "b43787f3c6035f3e284bed48529486a893fa104063c15e69e87e060bc3c11494"
+  },
+  {
     "file": "npm-education.json.gz",
     "sha256": "8d2ded77da4e5c3d72a81c527c4466017a0b5cd3232347809921305e3ef0dc80"
   },
