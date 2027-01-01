@@ -2272,6 +2272,10 @@
     "sha256": "9706da1d042e7cdde2619c6459e5bb8928079d8284b0dde1eefdd51ee28016e6"
   },
   {
+    "file": "uk-bills.json.gz",
+    "sha256": "255094c901fe6b9a66476fe49c55a3a71b27fd25737342b2a2ef3017aa78793d"
+  },
+  {
     "file": "ukdata-arts.json.gz",
     "sha256": "c8ad9e27a7c5f2d7248137ed7bc26f8585702f9eb82201bbbc2ab5b028a668da"
   },
