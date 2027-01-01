@@ -380,6 +380,10 @@
     "sha256": "b8ba40ac7a78ebd92bd22aa665c0a2480014ca255dfdc0dd8189a5b0fdf4fed8"
   },
   {
+    "file": "f1db-sports.json.gz",
+    "sha256": "9a7d979f2ef004869ab3ea543bffc1e5221263fb08ce7154e1ab812c45ec5568"
+  },
+  {
     "file": "fdroid-education.json.gz",
     "sha256": "acca55b96a9e22df641fa011150b66ec7c6381a2ba05740ab7aefe0959a9d818"
   },
