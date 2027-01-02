@@ -2085,27 +2085,27 @@
   },
   {
     "file": "onet-arts.json.gz",
-    "sha256": "8da48225ed436fc4876c5cc2d55cdcb7b54f3c9cd4508dd8cc806ad1ad8595c5"
+    "sha256": "baa93dd6c658ea6eae11a3fb4d930a8b94938a47b244cd69f1cf5e8f58798e25"
   },
   {
     "file": "onet-education.json.gz",
-    "sha256": "b39d58c55b6bf68b9385a58985618c9a986024453125f3b98b46b4d869486193"
+    "sha256": "85520a0594b7adf0496933367cb97a42ff19eeec74cae5aca37e493ab8224557"
   },
   {
     "file": "onet-government.json.gz",
-    "sha256": "8681e42c8234ad4c69e4d5d07e9876435c4d3bc89944ce66ed0809a8afedb479"
+    "sha256": "8ba482f939f0a61d921bbb68f3fa95304a7cb265739bbda5b20dd723e96956f3"
   },
   {
     "file": "onet-law.json.gz",
-    "sha256": "62eb14b2b64bd7e582c95a4f8a1d36c954eaac20ef9ac05d3aa8a10697d993bb"
+    "sha256": "ccc228ce3e8eb03ad46fb31d3e314e607d09657b055b234681620d16a1f04346"
   },
   {
     "file": "onet-lifestyle.json.gz",
-    "sha256": "030738651350fb55488cb8a3efbab0ebbd501eb1ae611d928878c270f4adb630"
+    "sha256": "ff7ba10a5c08047960a08214f8ea4292860724fc65cdb3332b56d589bb3d02cb"
   },
   {
     "file": "onet-transport.json.gz",
-    "sha256": "0c7ac7e9593cfad9aef30c19905f7f6c9c41284a50478db9df2827299594f1a2"
+    "sha256": "1f2ca281f240747ce690027eb58ecf9887b8e7ba66f39351c615752a6df58f43"
   },
   {
     "file": "openalex-arts.json.gz",
