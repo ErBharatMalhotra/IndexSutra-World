@@ -1776,6 +1776,30 @@
     "sha256": "5e99634c006953d02a8997b7110164997ad53fa14addd92fa73402f68006dd45"
   },
   {
+    "file": "naics-arts.json.gz",
+    "sha256": "cab707c01557e8fc644d06a44403739f671330097c0ebafa01895ac8de9e5546"
+  },
+  {
+    "file": "naics-education.json.gz",
+    "sha256": "28b0a389165ff81860ee24fe943102b47c4a5f6794161908e84821c9525f0f2c"
+  },
+  {
+    "file": "naics-government.json.gz",
+    "sha256": "e4241a007b1238cd209deb3c3ede6e21a5bacf84b996017b70cd4b835e4d682c"
+  },
+  {
+    "file": "naics-lifestyle.json.gz",
+    "sha256": "284e8580c41bb311eadf7277cfe1e5ca2e5dcb308ee4bdb5fd9445cb6e842cf3"
+  },
+  {
+    "file": "naics-media.json.gz",
+    "sha256": "eeba2f89a2a818b78b6d378d55da1c0cb742ef63e98547d35afae88c797188e4"
+  },
+  {
+    "file": "naics-transport.json.gz",
+    "sha256": "fa86895594d3c331858cf68309fbd3a2fc5dfbd045004ada0b7c722d3ebbbc71"
+  },
+  {
     "file": "nga-artworks-0.json.gz",
     "sha256": "2ba5505bdeb336488c9bd67e88323ea82f320f08e3246e5eb84b15c73e301518"
   },
