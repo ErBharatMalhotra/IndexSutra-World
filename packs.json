@@ -424,6 +424,34 @@
     "sha256": "bc7adc582320682bb4182c859e5bdfac0e11d25ccc4c54b594d11b0aa475e9e8"
   },
   {
+    "file": "iana-language-extlang.json.gz",
+    "sha256": "64d4ebd88ff412d88ce34e01846af5880fa246d043d3c394108a23bc29c03b74"
+  },
+  {
+    "file": "iana-language-grandfathered.json.gz",
+    "sha256": "4fb4cbee207cb86226be1e113c908c768ceb5e1ae92ab144ec1847be415bbaab"
+  },
+  {
+    "file": "iana-language-language.json.gz",
+    "sha256": "cd1abc5fe497b26117d709c06202ff4a6441efe957f8e3395e13b8f81152fb50"
+  },
+  {
+    "file": "iana-language-redundant.json.gz",
+    "sha256": "380a46210e83ab965d34575045a79fc8c8c6172b6075a536b3160105ced19ac2"
+  },
+  {
+    "file": "iana-language-region.json.gz",
+    "sha256": "daff21bf5779948c89999de6d92cc3dca1015a8e41eaaa3d86fb62ea6f950588"
+  },
+  {
+    "file": "iana-language-script.json.gz",
+    "sha256": "ca8c3dada114ac4e9935955d27548d9bd13e6f82c495004b97964bf04791a91e"
+  },
+  {
+    "file": "iana-language-variant.json.gz",
+    "sha256": "1d7814655d070e295bf728feff5de6d70efb098a6c516411707ca64aa5570fbf"
+  },
+  {
     "file": "iana-media-media.json.gz",
     "sha256": "803c0228fa7df49083505b8df3e0f606d205405bade75bdf962bf935fc2258ef"
   },
