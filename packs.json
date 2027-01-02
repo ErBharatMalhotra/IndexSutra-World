@@ -380,6 +380,14 @@
     "sha256": "b8ba40ac7a78ebd92bd22aa665c0a2480014ca255dfdc0dd8189a5b0fdf4fed8"
   },
   {
+    "file": "epmc-education.json.gz",
+    "sha256": "eb5a0ffe04176694f5ebee2fc9752f257824b6c8250e8759374233b4aaa72065"
+  },
+  {
+    "file": "epmc-languages.json.gz",
+    "sha256": "8295816d649f56337305712511cf22b9f7dce850eac016723efd04f416eca5ab"
+  },
+  {
     "file": "f1db-sports.json.gz",
     "sha256": "9a7d979f2ef004869ab3ea543bffc1e5221263fb08ce7154e1ab812c45ec5568"
   },
